@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="en" data-part="7">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 310 · Interventional Pulmonary Medicine — Harrison’s 22e · Part 7</title>
+<meta name="description" content="How bronchoscopy diagnoses and stages lung cancer, how central airway obstruction is relieved with ablation, bronchoplasty and stents, and how interventional pulmonology treats emphysema, asthma and pleural disease.">
+<meta name="theme-color" content="#f1f6f3">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch310-s1.js"></script>
+<style>
+  #w-guidance .w-choices button { flex: 1 1 140px; text-align: center; }
+  #w-cao .w-choices button { flex: 1 1 120px; text-align: center; }
+  #w-cao .cao-art { margin: 10px 0 4px; }
+  #w-cao .airway .les-intrinsic,
+  #w-cao .airway .les-extrinsic { display: none; }
+  #w-cao .airway[data-type="intrinsic"] .les-intrinsic,
+  #w-cao .airway[data-type="mixed"] .les-intrinsic { display: inline; }
+  #w-cao .airway[data-type="extrinsic"] .les-extrinsic,
+  #w-cao .airway[data-type="mixed"] .les-extrinsic { display: inline; }
+</style>
+</head>
+<body data-ch="310" data-section="ch310-s1" data-root="..">
+<div class="layout">
+<main class="chapter" id="main">
+
+  <header class="chapter-hero" id="top" data-num="310">
+    <p class="eyebrow">Part 7 · Chapter 310 · Page 1 of 1</p>
+    <h1>Interventional Pulmonary Medicine</h1>
+    <p class="authors">Interventional Pulmonary Medicine · Lonny Yarmus, David Feller-Kopman</p>
+    <div class="hero-meta">
+      <span class="chip">⏱ ~22 min</span>
+      <span class="chip">2 figures</span>
+      <span class="chip">1 table</span>
+      <span class="chip">2 interactive tools</span>
+      <a class="chip" href="#review">Flashcards &amp; quiz ↓</a>
+    </div>
+    <p class="hero-lede">Interventional pulmonology has turned the airway and pleural space into treatable territory: it can sample a mediastinal node and stage a lung cancer in one procedure, reopen a trachea blocked by tumour, and drain an infected pleura without a thoracotomy. An internist needs to know which patients can be helped, with what, and how urgently — because the difference between an elective bronchoscopy and a rigid-scope emergency is often a few days of increasing obstruction.</p>
+  </header>
+
+  <ul class="objectives" aria-label="What you will be able to do">
+    <li>Explain what advanced diagnostic bronchoscopy adds to lung cancer diagnosis and staging.</li>
+    <li>Match convex EBUS, radial-probe EBUS, electromagnetic navigation, robotic platforms and cone-beam CT to the right target.</li>
+    <li>Classify central airway obstruction as intrinsic, extrinsic or mixed, and choose ablation, bronchoplasty or stenting appropriately.</li>
+    <li>Distinguish treatments with immediate effect from those with a delayed effect in the airway.</li>
+    <li>Apply the book’s evidence on bronchial thermoplasty, bronchoscopic lung volume reduction and pleural interventions to patient selection.</li>
+    <li>Define persistent air leak and describe the role of the Spiration Valve System.</li>
+  </ul>
+
+  <div class="tldr">
+    <h2>The big ideas</h2>
+    <ol>
+      <li>Bronchoscopy has moved from a diagnostic look down the airway to real-time, image-guided sampling of nodes and peripheral lesions — cEBUS is the gold standard for lung cancer staging.</li>
+      <li>Central airway obstruction kills by mechanics; rigid bronchoscopy with ablation, bronchoplasty and stenting gives rapid relief and improves both quality of life and survival.</li>
+      <li>Heat and cold ablation work immediately; brachytherapy and photodynamic therapy are delayed and are unsuitable when relief must be immediate.</li>
+      <li>Bronchoscopic lung volume reduction with one-way valves mimics surgical volume reduction with less perioperative harm, but only selected emphysema patients benefit.</li>
+      <li>In the pleura, indwelling pleural catheters are as acceptable as chemical pleurodesis for malignant effusion, and intrapleural rtPA plus DNase lets most patients with pleural infection avoid surgery.</li>
+    </ol>
+  </div>
+
+  <section class="sec" id="overview" data-toc="Overview">
+    <h2>Interventional pulmonary medicine</h2>
+    <p>Interventional pulmonary medicine is a subspecialty of pulmonary and critical care medicine focusing on the evaluation and management of patients with thoracic malignancy, central airway obstruction, pleural disease, and advanced obstructive lung disease such as chronic obstructive pulmonary disease (COPD)/emphysema and asthma. Novel minimally invasive interventions have drastically changed the way we care for patients. In this chapter, we will summarize recent developments and evolving technologies in interventional pulmonology (IP).</p>
+
+    <div class="cards">
+      <div class="card"><span class="tag">Diagnose</span><h4>Thoracic malignancy</h4><p>Image-guided nodal staging, molecular tissue, and peripheral nodule sampling.</p></div>
+      <div class="card"><span class="tag">Open</span><h4>Central airway obstruction</h4><p>Ablation, bronchoplasty and stenting to restore patency and relieve symptoms fast.</p></div>
+      <div class="card"><span class="tag">Drain</span><h4>Pleural disease</h4><p>Thoracic ultrasound, medical thoracoscopy, indwelling catheters and intrapleural fibrinolytics.</p></div>
+      <div class="card"><span class="tag">Reduce</span><h4>Advanced obstructive disease</h4><p>Bronchial thermoplasty for asthma and valve-based lung volume reduction for emphysema.</p></div>
+    </div>
+
+    <div class="reveal" data-q="Why does an internist need to know about interventional pulmonology rather than just refer to it?">
+      <p>Because the referral question is usually decided in the clinic: which nodule needs sampling, whether a breathless patient has central obstruction rather than just COPD, and when a recurrent effusion needs a catheter rather than repeated taps. Recognising the indication and the urgency is what gets the right patient to the right procedure in time.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="diagnostic" data-toc="Diagnostic bronchoscopy">
+    <h2>DIAGNOSTIC BRONCHOSCOPY</h2>
+    <p>Bronchoscopy’s power has always come from direct access to the airway, and each technical step widened that access. With the introduction of the rigid bronchoscope by Gustav Killian in 1897, the mortality associated with foreign-body aspiration dropped from over 90% to less than 5%, as patients no longer had to suffer from airway obstruction and postobstructive pneumonia. Shigeto Ikeda developed the flexible bronchoscope in 1967, allowing access to the peripheral airways and lung parenchyma. In 2018, the first robotic-assisted bronchoscopy platforms were introduced, providing a novel approach with the ability to reach further into the peripheral lung reliably with precise control. Bronchoscopy has remained an important diagnostic and therapeutic procedure, and recent technology has significantly increased its utility.</p>
+
+    <div class="stats">
+      <div class="stat"><span class="n">&gt;90% → &lt;5%</span><span class="l">mortality from foreign-body aspiration after the rigid bronchoscope (1897)</span></div>
+      <div class="stat"><span class="n">1967</span><span class="l">Ikeda’s flexible bronchoscope reaches the peripheral airways and parenchyma</span></div>
+      <div class="stat"><span class="n">2018</span><span class="l">first robotic-assisted bronchoscopy platforms</span></div>
+    </div>
+
+    <ol class="timeline">
+      <li><span class="when">1897</span>Gustav Killian introduces the rigid bronchoscope; mortality from aspirated foreign bodies falls from over 90% to less than 5%.</li>
+      <li><span class="when">1967</span>Shigeto Ikeda develops the flexible bronchoscope, opening the peripheral airways and lung parenchyma to inspection and biopsy.</li>
+      <li><span class="when">2018</span>The first robotic-assisted bronchoscopy platforms arrive, reaching further into the peripheral lung reliably and with precise control.</li>
+    </ol>
+
+    <div class="reveal" data-q="The rigid bronchoscope is older and stiffer than the flexible scope. Why did its arrival turn a near-certain death sentence into a survivable event?">
+      <p>Because the deaths were mechanical: an aspirated foreign body obstructed the airway and caused postobstructive pneumonia. The rigid bronchoscope let the obstruction be relieved, so patients no longer died of airway obstruction and postobstructive pneumonia. The flexible scope later added reach into the periphery, not removal of large central objects.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="ebus" data-toc="Endobronchial ultrasound">
+    <h2>ENDOBRONCHIAL ULTRASOUND</h2>
+    <p>The diagnosis and staging of lung cancer remain one of the most important roles of advanced diagnostic bronchoscopy and IP. Convex endobronchial ultrasound (cEBUS) is a flexible bronchoscope combined with ultrasound technology that allows for real-time visualization during transbronchial needle aspiration (TBNA) of mediastinal and hilar lymph nodes and masses adjacent to the airways (Fig. 310-1).</p>
+
+    <figure class="fig" id="fig-310-1">
+      <img src="../assets/img/ch310/fig310-1.png" alt="Grayscale endobronchial ultrasound image labelled JOHNS HOPKINS, showing an EBUS needle with an arrow entering the 4L lymph node; the pulmonary artery (PA) and aorta (AO) are labelled on either side." width="718" height="666">
+      <figcaption><b>Figure 310-1</b> Endobronchial ultrasound transbronchial needle aspiration image of needle under ultrasound guidance sampling station 4L lymph node. AO, aorta; PA, pulmonary artery.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>The grey fan is the ultrasound sector seen from the bronchoscope. The bright line is the needle, and the dark structure it enters is the 4L node; the aorta (AO) and pulmonary artery (PA) are the labelled landmarks beside it, letting the operator guide the needle in real time.</p>
+      </aside>
+    </figure>
+
+    <p>With a sensitivity of 90% and a specificity of 100%, cEBUS is the gold standard for lung cancer staging. It can also provide sufficient tissue to perform molecular profiling to guide targeted therapies in lung cancer, with adequacy rates for testing that exceed 95%.</p>
+
+    <div class="stats">
+      <div class="stat"><span class="n">90%</span><span class="l">sensitivity of cEBUS for lung cancer staging</span></div>
+      <div class="stat"><span class="n">100%</span><span class="l">specificity of cEBUS</span></div>
+      <div class="stat"><span class="n">&gt;95%</span><span class="l">adequacy of cEBUS tissue for molecular testing</span></div>
+    </div>
+
+    <p>cEBUS is also extremely helpful in diagnosing mediastinal and hilar adenopathy due to sarcoidosis. The use of endobronchial ultrasound to diagnose lymphomas has historically been of limited utility owing to lack of tissue architecture in needle aspirates. However, advances in cEBUS using a cryobiopsy technique in lieu of needle aspirate have shown promise in providing adequate tissue and histopathologic architecture from intranodal cryobiopsy.</p>
+
+    <div class="reveal" data-q="Why can cEBUS diagnose sarcoidosis well but lymphoma poorly with the same needle?">
+      <p>Because cEBUS is helpful for sarcoidosis on a needle aspirate, whereas lymphoma diagnosis depends on tissue architecture — how the cells are arranged — and the aspirate loses that architecture. Taking a cryobiopsy through the cEBUS scope instead yields adequate tissue that preserves the histopathologic architecture.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="peripheral" data-toc="Peripheral bronchoscopy">
+    <h2>PERIPHERAL BRONCHOSCOPY</h2>
+    <p>Evaluations of pulmonary nodules and lung masses are frequent indications for bronchoscopy as a way to achieve a minimally invasive diagnosis. Historically, the diagnostic yield of bronchoscopy to target peripheral pulmonary lesions was &lt;60%. Multiple guidance platforms now allow for improved access in the periphery of the lung.</p>
+
+    <div class="cards">
+      <div class="card"><span class="tag">Reach</span><h4>Ultrathin bronchoscopes</h4><p>Smaller or ultrathin bronchoscopes &lt;4 mm in diameter can be combined with available imaging tools to improve target localization.</p></div>
+      <div class="card"><span class="tag">See</span><h4>Radial-probe EBUS</h4><p>A radial scanning ultrasound probe is inserted through the bronchoscope and into the lung, producing a real-time image of the target lesion.</p></div>
+      <div class="card"><span class="tag">Steer</span><h4>Electromagnetic navigation</h4><p>ENB manipulates thin-slice CT images to create virtual airway reconstructions used as guided maps during bronchoscopy.</p></div>
+      <div class="card"><span class="tag">Stabilise</span><h4>Robotic platforms</h4><p>Enhanced articulation and stability of a robotic arm replace the traditional flexible bronchoscope.</p></div>
+    </div>
+
+    <p>Radial-probe endobronchial ultrasound utilizes a radial scanning ultrasound probe that is inserted through the bronchoscope and into the lung, producing a real-time image of the target lesion. Electromagnetic navigation bronchoscopy (ENB) involves image-guidance systems that manipulate thin-slice computed tomography (CT) images to create virtual airway reconstructions used as guided maps during bronchoscopy. Robotic-assisted bronchoscopic platforms offer the enhanced articulation and stability of a robotic arm, replacing the traditional flexible bronchoscope.</p>
+
+    <p>Recent innovation has allowed for advances in intraprocedural imaging. Mobile cone beam CT scanners in combination with advanced peripheral bronchoscopy allow for image confirmation of a biopsy within the lesion of interest. Studies are currently underway to explore further the utility of these systems for peripheral lesion biopsy and the impact of advanced imaging techniques.</p>
+
+    <div class="widget" id="w-guidance">
+      <div class="w-head"><span class="w-badge">Airway model</span><h4>Match the guidance tool to the target</h4></div>
+      <div class="w-body"><!-- filled by assets/js/chapters/ch310-s1.js --></div>
+    </div>
+
+    <div class="reveal" data-q="A 2 cm nodule sits in the right upper lobe beyond the visible airways. Why is plain flexible bronchoscopy alone a poor choice?">
+      <p>Because the historical diagnostic yield for peripheral lesions was &lt;60%: the scope cannot see the lesion and has no way to confirm that it is inside it. The modern answer is to add guidance — an ultrathin scope, a radial probe, a CT-derived virtual map, a robotic arm or cone-beam CT — so the target can be localized and the biopsy confirmed within it.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="therapeutic" data-toc="Therapeutic bronchoscopy">
+    <h2>THERAPEUTIC BRONCHOSCOPY</h2>
+    <p>Therapeutic bronchoscopy is indicated for the relief of malignant and nonmalignant central airway obstruction, asthma, and emphysema. Active research is also focusing on the utility of bronchoscopy for the ablation of early-stage lung cancer, as well as the treatment of chronic bronchitis.</p>
+
+    <aside class="callout key">
+      <p class="callout-title">Key point</p>
+      <p>The same instrument that diagnoses also treats. The rest of this page follows the therapeutic tree: relieve obstruction (ablation, bronchoplasty, stenting), then the newer indications — intratumoral chemotherapy, early cancer ablation, asthma and emphysema — and finally the pleural space.</p>
+    </aside>
+  </section>
+
+  <section class="sec" id="cao" data-toc="Central airway obstruction">
+    <h2>CENTRAL AIRWAY OBSTRUCTION</h2>
+    <p>Central airway obstruction (CAO) describes obstruction of the trachea, main stem bronchi, bronchus intermedius, and/or lobar bronchi, and can present as intrinsic (endoluminal), extrinsic (extraluminal), or mixed (extraluminal tumor resulting in mass effect and endoluminal involvement) (Fig. 310-2). The differential diagnosis of CAO is shown in Table 310-1.</p>
+
+    <figure class="fig" id="fig-310-2">
+      <img src="../assets/img/ch310/fig310-2.png" alt="Three labelled panels A, B and C showing the trachea and main bronchi. Intrinsic: tumour grows within the airway lumen. Extrinsic: a mass compresses the airway from outside. Mixed: tumour is present both within the lumen and compressing it from outside." width="1434" height="692">
+      <figcaption><b>Figure 310-2</b> Types of central airway obstruction.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Look at where the red tumour sits relative to the pale airway wall. Inside the lumen is intrinsic; outside pressing in is extrinsic; both together is mixed. The type decides whether you ablate, stent, or do both.</p>
+      </aside>
+    </figure>
+
+    <p>Patients often initially present with cough and exertional dyspnea, but then progress with increasing severity of obstruction to dyspnea at rest, stridor, and respiratory failure. Patients may also have wheezing, hemoptysis, or symptoms of postobstructive infection.</p>
+
+    <div class="table-block" id="table-310-1">
+      <p class="table-cap"><span class="t-label">Table 310-1</span><span class="t-title">Differential Diagnosis of Central Airway Obstruction</span></p>
+      <table class="data">
+        <thead>
+          <tr><th scope="col">MALIGNANT</th><th scope="col">NONMALIGNANT</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Primary airway carcinoma</td><td>Lymphadenopathy</td></tr>
+          <tr><td>Bronchogenic</td><td>Sarcoidosis</td></tr>
+          <tr><td>Carcinoid adenoid cystic</td><td>Infectious (i.e., tuberculosis, histoplasmosis)</td></tr>
+          <tr><td>Mucoepidermoid</td><td>Cartilage</td></tr>
+          <tr><td>Metastatic carcinoma to the airway</td><td>Relapsing polychondritis</td></tr>
+          <tr><td>Bronchogenic</td><td>Granulation tissue from endotracheal tubes</td></tr>
+          <tr><td>Renal cell</td><td>Tracheostomy tubes</td></tr>
+          <tr><td>Breast</td><td>Airway stents</td></tr>
+          <tr><td>Thyroid</td><td>Foreign bodies</td></tr>
+          <tr><td>Colon</td><td>Surgical anastomosis</td></tr>
+          <tr><td>Sarcoma</td><td>Granulomatosis with polyangiitis</td></tr>
+          <tr><td>Melanoma</td><td>Pseudotumor</td></tr>
+          <tr><td>Laryngeal carcinoma</td><td>Hamartomas</td></tr>
+          <tr><td>Esophageal carcinoma</td><td>Amyloid</td></tr>
+          <tr><td>Mediastinal tumors</td><td>Papillomatosis</td></tr>
+          <tr><td>Thymus</td><td>Hyperdynamic</td></tr>
+          <tr><td>Thyroid</td><td>Tracheomalacia</td></tr>
+          <tr><td>Germ cell</td><td>Bronchomalacia</td></tr>
+          <tr><td>Lymphadenopathy</td><td>Idiopathic</td></tr>
+          <tr><td rowspan="6">Lymphoma</td><td>Tuberculosis</td></tr>
+          <tr><td>Sarcoidosis</td></tr>
+          <tr><td>Other</td></tr>
+          <tr><td>Foreign-body goiter</td></tr>
+          <tr><td>Mucus plug</td></tr>
+          <tr><td>Blood clot</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>Rigid bronchoscopy is the preferred tool to manage CAO in conjunction with ablative therapies, balloon bronchoplasty, and airway stenting to offer rapid symptomatic relief with immediate reductions in the level of required care. Therapeutic bronchoscopy for CAO has been shown to significantly improve both quality of life and survival.</p>
+
+    <div class="widget" id="w-cao">
+      <div class="w-head"><span class="w-badge">Airway model</span><h4>Classify the obstruction, choose the relief</h4></div>
+      <div class="w-body"><!-- filled by assets/js/chapters/ch310-s1.js --></div>
+    </div>
+
+    <div class="reveal" data-q="A patient with a lung cancer has a node pressing the trachea from outside and no tumour inside the lumen. Which single intervention best addresses the mechanics?">
+      <p>An airway stent. Ablation destroys tissue inside the lumen; here the problem is external compression, so the airway needs to be held open from within. Stents are commonly used for CAO due to extrinsic compression, and with patency restored the patient gets rapid symptomatic relief.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="ablation" data-toc="Ablative therapies">
+    <h2>ABLATIVE THERAPIES FOR CAO</h2>
+    <p>Ablative therapy in the airway consists of both heat (laser, electrocautery, and argon plasma coagulation) and cold (cryotherapy) modalities. These techniques are most commonly used to destroy tumor and provide hemostasis. The cryoprobe can also be used for foreign-body removal.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Heat — immediate</h4>
+        <ul>
+          <li>Laser</li>
+          <li>Electrocautery</li>
+          <li>Argon plasma coagulation</li>
+        </ul>
+        <p>Used to destroy tumour and to provide hemostasis.</p>
+      </div>
+      <div>
+        <h4>Cold — immediate</h4>
+        <ul>
+          <li>Cryotherapy</li>
+        </ul>
+        <p>Also destroys tumour; the cryoprobe can additionally remove foreign bodies.</p>
+      </div>
+    </div>
+
+    <p>Other modalities, such as brachytherapy (BRT) and photodynamic therapy (PDT), have a delayed therapeutic effect and are often not suitable for situations where immediate relief of airway obstruction is desired.</p>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall</p>
+      <p>Reaching for brachytherapy or photodynamic therapy in a patient who is stridulous and tiring is the wrong trade: both act late. When the airway must be opened today, use heat or cold ablation, bronchoplasty and stenting.</p>
+    </aside>
+
+    <div class="reveal" data-q="Why is the cryoprobe listed both as an ablation tool and as a way to remove a foreign body?">
+      <p>Because the same freezing probe adheres to and extracts material. In tumour it destroys tissue; against a foreign body it can grip and pull the object out — a use the book states explicitly.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="bronchoplasty" data-toc="Bronchoplasty">
+    <h2>BRONCHOPLASTY</h2>
+    <p>Bronchoplasty (or bronchial dilation) can be achieved with the barrel of the rigid bronchoscope or with balloons that can be passed via the rigid or flexible bronchoscope. Bronchoplasty is most commonly used for dilation of stenotic airways or disruption of webs related to nonmalignant causes of airway diseases.</p>
+
+    <p>Although dilation generally leads to immediate relief of the stenosis, results can be short-lived, and hence, this technique is often combined with airway stenting. Complications are rare but can include airway tears if proper techniques are not followed.</p>
+
+    <aside class="callout pearl">
+      <p class="callout-title">Clinical pearl</p>
+      <p>Dilation buys the airway open at once, but the relief can be short-lived. That is why the technique is often combined with airway stenting rather than used alone.</p>
+    </aside>
+
+    <div class="reveal" data-q="Why combine bronchoplasty with stenting instead of dilating alone?">
+      <p>Because dilation usually relieves the stenosis immediately but the result can be short-lived. A stent placed after dilation holds the airway open and reduces the chance of recurrence; the combination is the practical answer for nonmalignant strictures and webs.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="stenting" data-toc="Airway stenting">
+    <h2>AIRWAY STENTING</h2>
+    <p>After airway patency is achieved, airway stents can be utilized to prevent recurrence of CAO. Reports of endoscopically implantable stents for the airways date back to 1914. Airway stents are commonly used to treat patients with CAO due to extrinsic compression from a variety of malignant and nonmalignant disorders. Stents are effective and lead to symptomatic relief in &gt;90% of patients.</p>
+
+    <p>A variety of airway stents are available, each with its own benefits and detriments; it is important to choose the right stent for the specific indication. Stent complications are not uncommon and include migration, mucostasis, infection, and the development of granulation tissue.</p>
+
+    <div class="stats">
+      <div class="stat"><span class="n">1914</span><span class="l">first reports of endoscopically implantable airway stents</span></div>
+      <div class="stat"><span class="n">&gt;90%</span><span class="l">of patients obtain symptomatic relief from stenting</span></div>
+      <div class="stat"><span class="n">4</span><span class="l">common complications: migration, mucostasis, infection, granulation tissue</span></div>
+    </div>
+
+    <p>First-generation biodegradable stents, custom three-dimensional printed stents, and drug-coated stents are currently being evaluated, working toward a personalized medicine approach wherein stents are tailored to an individual’s airway anatomy and underlying disease.</p>
+
+    <div class="reveal" data-q="A stent relieves the obstruction but the patient returns with a blocked, infected stent. What has happened, and what does it teach about stent choice?">
+      <p>This is mucostasis and infection — two of the recognised stent complications — often with granulation tissue. It shows why the right stent for the indication matters: the device is a trade-off between holding the airway open and creating a surface that collects secretions or provokes granulation. Newer biodegradable, 3D-printed and drug-coated stents aim to reduce that penalty.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="eitc" data-toc="Intratumoral chemotherapy">
+    <h2>ENDOBRONCHIAL INTRATUMORAL CHEMOTHERAPY</h2>
+    <p>Endobronchial intratumoral chemotherapy (EITC) is an intervention aimed at improving and/or maintaining airway patency in patients with malignant CAO, with the potential to eliminate the need for airway stenting and its associated complications. Under bronchoscopic guidance, high-dose therapeutics can be safely injected directly into tumor to enhance response and limit systemic side effects. Multiple studies are ongoing to assess the efficacy of EITC.</p>
+
+    <div class="reveal" data-q="What is the theoretical attraction of injecting chemotherapy into the tumour rather than giving it systemically?">
+      <p>It concentrates a high dose where the obstruction is while limiting systemic exposure, so the airway might be kept patent without a stent and without the stent’s complications. The book is explicit that efficacy is still being studied, so this remains a promise rather than an established alternative.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="early-cancer" data-toc="Early-stage cancer ablation">
+    <h2>ABLATIVE THERAPIES FOR EARLY-STAGE LUNG CANCER</h2>
+    <p>Bronchoscopic ablation of early-stage lung cancer has long been described as the “holy grail” of bronchoscopy due to the appeal of staging, diagnosing, and treating biopsy-proven early-stage lung cancer in one procedural setting. There is limited experience with bronchoscopic radiofrequency ablation (B-RFA) and microwave ablation (MWA) as a potential means to treat early-stage lung cancer.</p>
+
+    <p>Ultimately, the efficacy of bronchoscopic ablation of early-stage nonoperable lung cancer must be proven in longitudinal studies demonstrating noninferiority in survival as compared to the current gold standard of stereotactic body radiation therapy (SBRT). To date, there are extremely limited safety and efficacy data for bronchoscopic ablation with multiple studies currently ongoing. Until there are adequate data to support the safe and effective use of this approach, bronchoscopic ablation is not recommended for clinical use.</p>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall</p>
+      <p>Do not offer bronchoscopic ablation to a patient with an early-stage, nonoperable lung cancer outside a trial. SBRT is the gold standard against which any new ablation must show noninferior survival, and the data do not yet exist.</p>
+    </aside>
+
+    <div class="reveal" data-q="The idea of diagnosing, staging and treating a small cancer in one bronchoscopy is attractive. Why is it not standard care?">
+      <p>Attractive is not the same as proven. The test it must pass is noninferiority in survival versus SBRT, and only longitudinal studies can show that. With extremely limited safety and efficacy data so far, the book says bronchoscopic ablation is not recommended for clinical use.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="asthma" data-toc="Therapies for asthma">
+    <h2>BRONCHOSCOPIC THERAPIES FOR ASTHMA</h2>
+    <p>Bronchial thermoplasty (BT) is a treatment for patients with severe persistent asthma who remain symptomatic despite maximal medical treatment that delivers radiofrequency energy to the airways to reduce their smooth muscle mass.</p>
+
+    <p>A pivotal randomized clinical trial did not show a change in forced expiratory volume in 1 s (FEV<sub>1</sub>) or airway hyperresponsiveness but was able to demonstrate an improvement in quality of life and reduction in exacerbation rates, visits to the emergency department, and days lost from school or work. At this time, the ideal asthma phenotypes and ideal candidates for this treatment modality remain to be determined, and thus, the utility of this approach remains limited.</p>
+
+    <div class="compare">
+      <div>
+        <h4>What the trial showed</h4>
+        <ul>
+          <li>Improved quality of life</li>
+          <li>Fewer exacerbations</li>
+          <li>Fewer emergency department visits</li>
+          <li>Fewer days lost from school or work</li>
+        </ul>
+      </div>
+      <div>
+        <h4>What it did not show</h4>
+        <ul>
+          <li>No change in FEV<sub>1</sub></li>
+          <li>No change in airway hyperresponsiveness</li>
+          <li>Ideal phenotype and candidate still undetermined</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A patient’s FEV1 does not improve after bronchial thermoplasty. Does that mean the treatment failed?">
+      <p>Not necessarily. The pivotal trial found no change in FEV<sub>1</sub> or airway hyperresponsiveness, but did find better quality of life and fewer exacerbations, emergency visits and days lost from school or work. The benefit is in exacerbations and experience, not in the spirometric number — though the ideal candidate remains undefined and overall utility is limited.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="copd" data-toc="Therapies for COPD">
+    <h2>BRONCHOSCOPIC THERAPIES FOR CHRONIC OBSTRUCTIVE PULMONARY DISEASE</h2>
+    <p>The National Emphysema Treatment Trial (NETT), published in 2003, demonstrated that lung volume reduction (LVR) surgery for severe emphysema confers improved survival and exercise capacity in patients with upper lobe–predominant disease and poor exercise capacity. At the same time, it showed high perioperative morbidity and mortality.</p>
+
+    <p>During the last decade, several bronchoscopic therapeutic modalities have been tested, including valves, coils, steam, stents, and foam, in patients with severe emphysema to mimic the physiologic effects of surgical lung volume reduction (SLVR) in a less invasive fashion.</p>
+
+    <div class="cards">
+      <div class="card"><span class="tag">Valves</span><h4>One-way endobronchial valves</h4><p>Block air entry while allowing air and mucus out, aiming at lobar collapse.</p></div>
+      <div class="card"><span class="tag">Coils</span><h4>Endobronchial coils</h4><p>Tested to mimic the physiologic effect of surgical volume reduction.</p></div>
+      <div class="card"><span class="tag">Thermal</span><h4>Steam</h4><p>A bronchoscopic modality tested in severe emphysema.</p></div>
+      <div class="card"><span class="tag">Other</span><h4>Stents and foam</h4><p>Further approaches evaluated to reduce lung volume less invasively.</p></div>
+    </div>
+
+    <aside class="callout evidence">
+      <p class="callout-title">The NETT lesson</p>
+      <p>Surgical LVR improved survival and exercise capacity specifically in upper lobe–predominant emphysema with poor exercise capacity, but at the price of high perioperative morbidity and mortality. Bronchoscopic techniques exist to obtain the same physiologic effect with less surgical insult.</p>
+    </aside>
+
+    <div class="reveal" data-q="NETT showed that surgical lung volume reduction improves survival in upper lobe–predominant emphysema, yet bronchoscopic alternatives were developed. What problem were they trying to solve?">
+      <p>Surgery improved survival and exercise capacity in that selected group, but it carried high perioperative morbidity and mortality. The bronchoscopic modalities — valves, coils, steam, stents and foam — were tested to mimic the physiologic effect of surgical lung volume reduction in a less invasive way; valve-based BLVR later showed a safety profile that compares favorably with surgery.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="blvr" data-toc="Lung volume reduction">
+    <h2>BRONCHOSCOPIC LUNG VOLUME REDUCTION</h2>
+    <p>Bronchoscopic lung volume reduction (BLVR) via valve placement involves placement of one-way valves in airways leading to areas of the lung with significant emphysema, allowing air and mucus to exit but blocking air entry to achieve lobar collapse. Several clinical trials on BLVR with valves have demonstrated improvements in lung function and overall improvement in quality of life and exercise tolerance. The overall safety profile of these valve systems compares favorably with SLVR with a lower rate of perioperative morbidity and mortality.</p>
+
+    <div class="reveal" data-q="A one-way valve is placed in an airway leading to an emphysematous lobe. In which direction does air move, and what is the result?">
+      <p>Air and mucus can exit the lobe, but air cannot enter. With air entry blocked, the lobe collapses — the same physiologic effect as surgical lung volume reduction, but achieved less invasively.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="pleural" data-toc="Pleural interventions">
+    <h2>PLEURAL INTERVENTIONS</h2>
+    <p>Thoracic ultrasound has become invaluable in the evaluation of patients with pleural effusion and pneumothorax. Medical thoracoscopy (also called pleuroscopy) is a minimally invasive technique most commonly used to evaluate recurrent exudative pleural effusions and is associated with a diagnostic yield of &gt;95%.</p>
+
+    <p>Indwelling pleural catheters (IPCs) have gained tremendous popularity and have been declared by evidence-based guidelines to be as acceptable as chemical pleurodesis for the management of symptomatic malignant pleural effusions. When comparing IPC and pleurodesis via talc slurry, two multicentered, open-label, randomized controlled trials demonstrated IPC effectively relieved dyspnea, decreased the duration of hospital stay, and lessened the need for future procedures. A recent study in patients without significant lung entrapment has shown that the outpatient administration of talc through an indwelling pleural catheter for the treatment of malignant pleural effusion resulted in a significantly higher chance of pleurodesis at 35 days than an indwelling catheter alone, with no deleterious effects.</p>
+
+    <div class="stats">
+      <div class="stat"><span class="n">&gt;95%</span><span class="l">diagnostic yield of medical thoracoscopy for recurrent exudative effusion</span></div>
+      <div class="stat"><span class="n">35 days</span><span class="l">outpatient talc through an IPC gives a higher chance of pleurodesis than IPC alone</span></div>
+      <div class="stat"><span class="n">&gt;90%</span><span class="l">of patients with pleural infection avoided surgery in MIST2</span></div>
+    </div>
+
+    <p><strong>Pleural infection</strong> (empyema or complex parapneumonic effusion) is commonly encountered in clinical practice. The mainstay of therapy typically consisted of antibiotics, drainage of the infected pleural space with tube thoracostomy, and possible need for surgical decortication. The landmark Multicenter Intrapleural Sepsis Trial (MIST2) demonstrated that intrapleural sequential administration of recombinant tissue plasminogen activator (rtPA) and DNase resulted in significant radiographic and clinical improvements and allowed &gt;90% of patients to avoid surgery. Randomized controlled trials are currently underway comparing intrapleural administration of rtPA and DNase to surgical decortication.</p>
+
+    <div class="reveal" data-q="A patient with malignant pleural effusion is breathless and the lung does not fully re-expand. Which is more suitable: talc pleurodesis or an indwelling pleural catheter?">
+      <p>An indwelling pleural catheter. The book describes adding outpatient talc through the catheter only in patients without significant lung entrapment; where the lung does not re-expand, the catheter still drains fluid and relieves dyspnoea. Trials also showed IPC relieved dyspnoea, shortened hospital stay and reduced the need for future procedures.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="pneumothorax" data-toc="Pneumothorax and air leak">
+    <h2>PNEUMOTHORAX AND PERSISTENT AIR LEAK</h2>
+    <p>Persistent air leak is defined as a nonresolving pneumothorax with an air leak lasting more than 5–7 days. For over a decade, the U.S. Food and Drug Administration has maintained a humanitarian device exemption for compassionate use of the Spiration Valve System for management of persistent air leak following lobectomy, segmentectomy, or LVR surgery, although the device has also been used “off-label” for the treatment of persistent air leak due to primary and secondary spontaneous pneumothoraces.</p>
+
+    <aside class="callout def">
+      <p class="callout-title">Definition</p>
+      <p><strong>Persistent air leak:</strong> a nonresolving pneumothorax with an air leak lasting more than 5–7 days.</p>
+    </aside>
+
+    <div class="reveal" data-q="What is the regulatory status of the Spiration Valve System for persistent air leak?">
+      <p>It is not a routine approved indication: the FDA maintains a humanitarian device exemption for compassionate use after lobectomy, segmentectomy or LVR surgery. Use for primary and secondary spontaneous pneumothoraces is “off-label”.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="summary" data-toc="Summary">
+    <h2>SUMMARY</h2>
+    <p>IP provides diagnostic and therapeutic options that span the spectrum of benign and malignant airway and pleural disorders. The constant innovations in diagnostic and treatment modalities have continued to help push the boundaries of pulmonary medicine.</p>
+
+    <aside class="callout key">
+      <p class="callout-title">Take it to the ward</p>
+      <p>Think of IP when the question is tissue (a node or peripheral nodule), mechanics (stridor, postobstructive infection, a compressed airway), or drainage (a recurrent malignant effusion or an infected pleura). Each has a minimally invasive answer, and each answer has a selection rule and a complication to watch.</p>
+    </aside>
+  </section>
+
+  <section class="sec" id="further-reading" data-toc="Further reading">
+    <h2>FURTHER READING</h2>
+    <details class="more">
+      <summary>Further reading <span class="hint">two references from the book</span></summary>
+      <div class="body">
+        <ul>
+          <li>ROBERTS ME et al: British Thoracic Society Guideline for pleural disease. Thorax 78:114, 2023.</li>
+          <li>WAHIDI MM et al: State of the art: Interventional pulmonology. Chest 157:734, 2020.</li>
+        </ul>
+      </div>
+    </details>
+  </section>
+
+  <section class="review" id="review">
+    <div class="review-head"><h2>Review this page</h2></div>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Interventional pulmonary medicine">
+      [
+        {"q": "What did Killian’s rigid bronchoscope do to mortality from foreign-body aspiration?", "a": "It dropped mortality from over 90% to less than 5%, by relieving airway obstruction and preventing postobstructive pneumonia."},
+        {"q": "What did Ikeda’s flexible bronchoscope (1967) add?", "a": "Access to the peripheral airways and lung parenchyma."},
+        {"q": "What is cEBUS and what is it the gold standard for?", "a": "Convex endobronchial ultrasound: a flexible bronchoscope with ultrasound for real-time TBNA of mediastinal and hilar nodes and adjacent masses; it is the gold standard for lung cancer staging."},
+        {"q": "What are the sensitivity and specificity of cEBUS?", "a": "Sensitivity 90% and specificity 100%."},
+        {"q": "Why has EBUS been poor for lymphoma, and what may fix it?", "a": "Needle aspirates lack tissue architecture; intranodal cryobiopsy through cEBUS provides adequate tissue and histopathologic architecture."},
+        {"q": "What was the historical diagnostic yield of bronchoscopy for peripheral lesions?", "a": "Less than 60%; guidance platforms — ultrathin scopes, radial EBUS, ENB, robotics and cone-beam CT — now improve access."},
+        {"q": "What does radial-probe EBUS provide?", "a": "A radial scanning ultrasound probe inserted through the bronchoscope into the lung, producing a real-time image of the target lesion."},
+        {"q": "What is ENB?", "a": "Electromagnetic navigation bronchoscopy: it manipulates thin-slice CT images into virtual airway reconstructions used as guided maps during bronchoscopy."},
+        {"q": "What are the three types of central airway obstruction?", "a": "Intrinsic (endoluminal), extrinsic (extraluminal) and mixed (external mass effect plus endoluminal involvement)."},
+        {"q": "Which tool is preferred to manage CAO, and with what?", "a": "Rigid bronchoscopy, combined with ablative therapies, balloon bronchoplasty and airway stenting for rapid symptomatic relief."},
+        {"q": "Which ablation modalities are immediate, and which are delayed?", "a": "Heat (laser, electrocautery, argon plasma coagulation) and cold (cryotherapy) act immediately; brachytherapy and photodynamic therapy are delayed."},
+        {"q": "What is bronchoplasty and why combine it with stenting?", "a": "Dilation with the rigid scope barrel or a balloon; relief is immediate but can be short-lived, so a stent is often placed to prevent recurrence."},
+        {"q": "How effective is airway stenting, and what are its complications?", "a": "It relieves symptoms in more than 90% of patients; complications include migration, mucostasis, infection and granulation tissue."},
+        {"q": "What is the mechanism of bronchoscopic lung volume reduction with valves?", "a": "One-way valves let air and mucus exit but block air entry to emphysematous regions, producing lobar collapse."},
+        {"q": "What did the pivotal bronchial thermoplasty trial show?", "a": "No change in FEV1 or airway hyperresponsiveness, but improved quality of life and fewer exacerbations, emergency visits and days lost from school or work."},
+        {"q": "What did MIST2 show?", "a": "Intrapleural sequential rtPA and DNase produced significant radiographic and clinical improvement and allowed more than 90% of patients with pleural infection to avoid surgery."},
+        {"q": "What is a persistent air leak?", "a": "A nonresolving pneumothorax with an air leak lasting more than 5–7 days."},
+        {"q": "What is the diagnostic yield of medical thoracoscopy?", "a": "More than 95% for recurrent exudative pleural effusions."}
+      ]
+      </script>
+      <script type="application/json" class="quiz" data-title="Self-test · Interventional pulmonary medicine">
+      [
+        {"q": "A 62-year-old with a 3 cm right upper lobe nodule also has a PET-avid 4L node. Which single test both samples the node and provides tissue for molecular profiling?", "options": ["Radial-probe EBUS", "Convex probe EBUS with TBNA", "Electromagnetic navigation alone", "Mobile cone-beam CT"], "answer": 1, "explain": "Convex EBUS gives real-time needle guidance into mediastinal and hilar nodes, with 90% sensitivity, 100% specificity and tissue adequacy above 95% for molecular testing. Radial EBUS images peripheral lesions without needle guidance, navigation steers but does not sample nodes, and cone-beam CT confirms position rather than obtaining nodal tissue."},
+        {"q": "A patient with a known lung primary develops stridor and is tiring. Imaging shows tumour filling the tracheal lumen. What is the most appropriate immediate approach?", "options": ["Brachytherapy", "Photodynamic therapy", "Rigid bronchoscopy with ablative therapy and stenting", "Repeat CT in 6 weeks"], "answer": 2, "explain": "Rigid bronchoscopy with ablation, balloon bronchoplasty and stenting gives rapid symptomatic relief. Brachytherapy and photodynamic therapy have a delayed effect and are unsuitable when immediate relief is needed, and delay in a tiring patient risks respiratory failure."},
+        {"q": "A 70-year-old with severe emphysema undergoes one-way valve placement. What does the valve aim to achieve?", "options": ["Lobar collapse by blocking air entry while allowing air and mucus out", "Chemical pleurodesis", "Dilation of a bronchial web", "Direct injection of chemotherapy into the tumour"], "answer": 0, "explain": "The valve is one-way: air and mucus can leave the emphysematous lobe but air cannot enter, so the lobe collapses and the remaining lung works better. Pleurodesis treats effusion, bronchoplasty treats stenosis, and intratumoral chemotherapy treats malignant obstruction."},
+        {"q": "Which statement about bronchial thermoplasty is supported by the pivotal trial?", "options": ["It raises FEV1 and reduces airway hyperresponsiveness", "It improves quality of life and reduces exacerbations without changing FEV1", "It is first-line treatment for mild asthma", "It is recommended for all patients with severe asthma"], "answer": 1, "explain": "The trial showed no change in FEV1 or airway hyperresponsiveness but improved quality of life and reduced exacerbations, emergency visits and days lost. It is for severe persistent asthma despite maximal medical treatment, and the ideal phenotype and candidate remain undetermined."},
+        {"q": "A patient with a malignant pleural effusion and a fully expandable lung is choosing between an indwelling pleural catheter and talc pleurodesis. What do the trials and guidelines support?", "options": ["Pleurodesis is superior in every outcome", "IPC is as acceptable as pleurodesis and reduced hospital stay and future procedures", "IPC is contraindicated in malignant effusion", "Neither is effective without surgery"], "answer": 1, "explain": "Evidence-based guidelines consider IPC as acceptable as chemical pleurodesis, and two multicentred open-label RCTs showed IPC relieved dyspnoea, shortened hospital stay and reduced future procedures. Pleurodesis remains an option but is not superior in every outcome."},
+        {"q": "A patient with empyema is treated with intrapleural rtPA and DNase. According to MIST2, what is the expected benefit?", "options": ["It replaces antibiotics", "It avoids the need for tube drainage", "More than 90% avoid surgery with radiographic and clinical improvement", "It is superior to surgical decortication in all cases"], "answer": 2, "explain": "MIST2 showed significant radiographic and clinical improvement and allowed more than 90% of patients to avoid surgery. Antibiotics and drainage remain part of therapy, and trials comparing the regimen with surgical decortication are still underway."},
+        {"q": "A solitary pulmonary nodule is 2 cm and lies beyond the visible airways. Which tool is passed through the bronchoscope into the lung and produces a real-time image of the target lesion?", "options": ["Convex EBUS", "Radial-probe EBUS", "Electromagnetic navigation", "Mobile cone-beam CT"], "answer": 1, "explain": "The radial scanning ultrasound probe is inserted through the bronchoscope and into the lung, producing a real-time image of the target lesion. Convex EBUS samples mediastinal and hilar nodes, ENB creates a virtual airway map, and cone-beam CT confirms that the biopsy is within the lesion."},
+        {"q": "A patient has a nonresolving pneumothorax with an air leak still present on day 8. How is this classified?", "options": ["A persistent air leak", "A tension pneumothorax", "A bronchopleural fistula excluded by definition", "Normal postoperative course"], "answer": 0, "explain": "Persistent air leak is defined as a nonresolving pneumothorax with an air leak lasting more than 5–7 days. Day 8 is beyond that threshold. It says nothing about tension, and a bronchopleural fistula is one mechanism rather than an exclusion."},
+        {"q": "A benign tracheal web causes stenosis. Dilation gives immediate relief. What is the best plan?", "options": ["Dilation alone, with no follow-up", "Dilation combined with airway stenting", "Brachytherapy", "Systemic chemotherapy"], "answer": 1, "explain": "Bronchoplasty is used for stenotic airways and webs from nonmalignant causes, but relief can be short-lived, so it is often combined with stenting. Brachytherapy is delayed and for tumour, and chemotherapy has no role in a benign web."},
+        {"q": "Which statement about bronchoscopic ablation of early-stage lung cancer is correct?", "options": ["It is the standard of care for nonoperable early-stage disease", "It has been proven noninferior to SBRT", "It is not recommended for clinical use until adequate safety and efficacy data exist", "It is preferred over surgery in all stage I disease"], "answer": 2, "explain": "The book states that efficacy must be proven by noninferiority in survival versus SBRT, and that data are extremely limited; bronchoscopic ablation is therefore not recommended for clinical use. It is not standard of care and has not been shown noninferior to SBRT."}
+      ]
+      </script>
+    </div>
+  </section>
+
+</main>
+</div>
+</body>
+</html>

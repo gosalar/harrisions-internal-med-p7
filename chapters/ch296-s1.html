@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="en" data-part="7" data-part-title="Disorders of the Respiratory System">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 296 · Disturbances of Respiratory Function — Harrison’s 22e · Part 7</title>
+<meta name="description" content="How the lung, chest wall and respiratory muscles set lung volumes, how airflow is limited, and how common diseases produce the PFT patterns of restriction and obstruction.">
+<meta name="theme-color" content="#f1f6f3">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch296-s1.js"></script>
+</head>
+<body data-ch="296" data-section="ch296-s1" data-root="..">
+<div class="layout">
+<main class="chapter" id="main">
+
+  <header class="chapter-hero" id="top" data-num="296">
+    <p class="eyebrow">Part 7 · Chapter 296 · Page 1 of 1</p>
+    <h1>Disturbances of Respiratory Function</h1>
+    <p class="authors">Disturbances of Respiratory Function · George R. Washko, William M. Oldham</p>
+    <div class="hero-meta">
+      <span class="chip">⏱ ~30 min</span>
+      <span class="chip">6 figures</span>
+      <span class="chip">0 tables</span>
+      <a class="chip" href="#review">Flashcards &amp; quiz ↓</a>
+    </div>
+    <p class="hero-lede">Every arterial blood gas and every spirometry printout is a report on three machines — lung, chest wall and respiratory muscles — and on how well ventilation is matched to perfusion. This page gives you the physiology to read that report, predict the pattern each disease produces, and explain why oxygen helps in one cause of hypoxaemia and not in another.</p>
+  </header>
+
+  <ul class="objectives" aria-label="What you will be able to do">
+    <li>Explain how the lung, chest wall and neuromuscular system interact to set FRC, TLC, RV and the work of breathing.</li>
+    <li>Interpret static pressure–volume behaviour, dynamic airflow limitation and the flow–volume loop.</li>
+    <li>Calculate alveolar oxygen tension and explain why shunt responds poorly to supplemental oxygen while V̇/Q̇ heterogeneity usually responds well.</li>
+    <li>Recognise the pulmonary function signature of restriction (fibrosis, obesity, muscle weakness) and of obstruction (asthma, emphysema).</li>
+    <li>Choose and interpret lung volumes, spirometry, diffusing capacity and arterial blood gases in a breathless patient.</li>
+  </ul>
+
+  <div class="tldr">
+    <h2>The big ideas</h2>
+    <ol>
+      <li>The respiratory system is three components in series — lung, chest wall and neuromuscular system — and FRC is the volume where the inward recoil of the lung exactly balances the outward recoil of the chest wall.</li>
+      <li>Airflow becomes limited because airways are collapsible: once the Bernoulli effect narrows a flow-limiting segment, exhaling harder no longer raises flow.</li>
+      <li>Alveolar ventilation sets PaCO2; the alveolar gas equation converts FIO2, barometric pressure and PaCO2 into PAO2.</li>
+      <li>Oxygen uptake is normally perfusion limited, not diffusion limited; diffusion limitation is rare.</li>
+      <li>Shunt and low V̇/Q̇ both lower PaO2, but only low V̇/Q̇ usually improves with supplemental oxygen.</li>
+      <li>Restriction lowers TLC; obstruction lowers FEV1/FVC and, in emphysema, raises TLC, FRC and RV while lowering DlCO.</li>
+    </ol>
+  </div>
+
+  <section class="sec" id="overview" data-toc="Overview">
+    <h2>Overview: the three jobs of the respiratory system</h2>
+    <p>The primary functions of the respiratory system — to oxygenate blood and eliminate carbon dioxide — require virtual contact between blood and fresh air, which facilitates diffusion of respiratory gases between blood and gas. This process occurs in the lung alveoli, where blood flowing through alveolar wall capillaries is separated from alveolar gas by an extremely thin membrane of flattened endothelial and epithelial cells, across which respiratory gases diffuse and equilibrate.</p>
+    <p>Blood flow through the lung is <strong>unidirectional</strong> via a continuous vascular path, along which venous blood absorbs oxygen from and loses CO<sub>2</sub> to inspired gas. The path for airflow, in contrast, reaches a <strong>dead end</strong> at the alveolar walls; thus, the alveolar space must be ventilated tidally, with inflow of fresh gas and outflow of alveolar gas alternating periodically at the respiratory rate (RR).</p>
+    <p>To provide an enormous alveolar surface area — typically <strong>70 m²</strong> — for blood-gas diffusion within the modest volume of a thoracic cavity (typically <strong>7 L</strong>), nature has distributed both blood flow and ventilation among millions of tiny alveoli through multigenerational branching of both pulmonary arteries and bronchial airways. Ideally, for the lung to be most efficient in exchanging gas, the fresh gas ventilation of a given alveolus must be matched to its perfusion. However, as a consequence of variations in tube lengths and calibers along these pathways, as well as the effects of gravity, tidal pressure fluctuations, and anatomic constraints from the chest wall, the alveoli vary in their relative ventilations and perfusions even in health.</p>
+
+    <aside class="callout key">
+      <p class="callout-title">Key point</p>
+      <p>For gas exchange to succeed, the system must meet four requirements at once. Failure of any one — ventilation, matching of perfusion to ventilation, diffusion, or reserve for increased demand — produces disease.</p>
+    </aside>
+
+    <ol class="steps">
+      <li><b>Ventilate the lung tidally</b> and so freshen alveolar gas.</li>
+      <li><b>Perfuse each alveolus</b> in a manner proportional to its ventilation.</li>
+      <li><b>Allow adequate diffusion</b> of respiratory gases between alveolar gas and capillary blood.</li>
+      <li><b>Accommodate several-fold increases</b> in the demand for oxygen uptake or CO<sub>2</sub> elimination imposed by metabolic needs or acid-base derangement.</li>
+    </ol>
+
+    <p>Given these multiple requirements for normal operation, it is not surprising that many diseases disturb respiratory function. This chapter considers in some detail the physiologic determinants of lung ventilation and perfusion, elucidates how the matching distributions of these processes and rapid gas diffusion allow normal gas exchange, and discusses how common diseases derange these normal functions — thereby impairing gas exchange, or at least increasing the work required by the respiratory muscles or heart to maintain adequate respiratory function.</p>
+
+    <div class="reveal" data-q="Why must alveolar gas be renewed tidally when blood flow through the lung is continuous?">
+      <p>Blood travels a continuous vascular path, so it is always arriving at the alveolus. Air, by contrast, reaches a dead end at the alveolar wall. Without tidal inflow of fresh gas and outflow of alveolar gas at the respiratory rate, alveolar gas would equilibrate with venous blood and no further diffusion gradient could exist.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="ventilation" data-toc="Ventilation">
+    <h2>VENTILATION</h2>
+    <p>It is useful to conceptualise the respiratory system as <strong>three independently functioning components</strong>: the lung, including its airways; the neuromuscular system; and the chest wall, which includes everything that is not lung or active neuromuscular system.</p>
+
+    <div class="cards">
+      <div class="card"><span class="tag">Component 1</span><h4>Lung and airways</h4><p>Provides the alveolar surface and the conducting pathways; its elastic recoil and airway calibre dominate the volume- and flow-related loads.</p></div>
+      <div class="card"><span class="tag">Component 2</span><h4>Neuromuscular system</h4><p>Generates the force. The mass of the respiratory muscles is part of the chest wall, while the force these muscles generate is part of the neuromuscular system.</p></div>
+      <div class="card"><span class="tag">Component 3</span><h4>Chest wall</h4><p>Everything that is not lung or active neuromuscular system — including the abdomen (especially an obese abdomen) and the heart (especially an enlarged heart).</p></div>
+    </div>
+
+    <p>Each of these three components has mechanical properties that relate to its enclosed volume (or — in the case of the neuromuscular system — the respiratory system volume at which it is operating) and to the rate of change of its volume (i.e., flow). The work of breathing required of the neuromuscular system is the sum of the work due to volume-related mechanical properties and the work from flow-related mechanical properties required to move air throughout the airways to create this volume change.</p>
+
+    <aside class="callout def">
+      <p class="callout-title">Definition</p>
+      <p><strong>Work of breathing</strong> = work against volume-related (elastic) mechanical properties + work against flow-related (resistive) mechanical properties, summed over the breaths taken.</p>
+    </aside>
+  </section>
+
+  <section class="sec" id="statics" data-toc="Volume-related properties">
+    <h2>Volume-Related Mechanical Properties—Statics</h2>
+    <p>Figure 296-1 shows the volume-related properties of each component of the respiratory system. The natural tendency of the lung is to collapse because of both surface tension at the air-liquid interface between alveolar wall lining fluid and alveolar gas and elastic recoil of the lung tissue itself.</p>
+
+    <p>To stay inflated, the pressure within the alveolus must equal or exceed the pressure at the pleural surface. This difference in pressures (P<sub>alveolus</sub> – P<sub>pleura</sub>) is expressed as the <dfn data-tip="The pressure distending the lung: alveolar pressure minus pleural pressure.">transpulmonary pressure</dfn>.</p>
+
+    <p>The elastic recoil of the lung is not constant, increasing with inflation. At high lung volume, the lung becomes rather stiff, so that large changes in transpulmonary pressure are required for relatively small changes in lung volume. In contrast, the lung is compliant at lower volumes, including those at which tidal breathing normally occurs.</p>
+
+    <p>At zero inflation pressure, even normal lungs retain some air in the alveoli. Because the small peripheral airways are tethered open by outward radial pull from inflated lung parenchyma attached to adventitia, as the lung deflates during exhalation, those small airways are pulled open progressively less, and eventually close, trapping some gas in the alveoli. This effect can be exaggerated with age and especially with obstructive airway diseases, resulting in gas trapping at quite large lung volumes.</p>
+
+    <p><strong>Functional residual capacity (FRC)</strong> is the passive resting point of the respiratory system, attained when the outward recoil of the chest wall is balanced exactly by the inward recoil of the lung.</p>
+
+    <p>The elastic behaviour of the passive chest wall (i.e., in the absence of neuromuscular activation) differs markedly from that of the lung. While the lungs become stiff at high volumes, the chest wall stiffens at low volumes due to squeezing together of ribs and intercostal muscles, diaphragm stretch, displacement of abdominal contents, and straining of ligaments and bony articulations.</p>
+
+    <p>The normal lung and chest wall function in <strong>mechanical series</strong>, and the pressure required to displace the passive respiratory system (lungs plus chest wall) at any volume is simply the sum of the elastic recoil pressure of the lungs and the transmural pressure across the chest wall. When plotted against respiratory system volume, this relationship assumes a sigmoid shape, exhibiting stiffness at high lung volumes (imparted by the lung), stiffness at low lung volumes (imparted by the chest wall or sometimes by airway closure), and compliance in the middle range of lung volumes where normal tidal breathing occurs.</p>
+
+    <p>As these recoils are transmitted through the pleural fluid, the lung is pulled both outward and inward simultaneously at FRC, where the negative intrapleural pressure is exactly offset by the positive intrapulmonary pressure, yielding an airway pressure of <strong>0 mmHg</strong>. The normal passive respiratory system would equilibrate at the FRC and remain there were it not for the actions of the respiratory muscles.</p>
+
+    <p>Gas flows from high to low pressure. The lung inflates when pressure at the airway opening exceeds pressure in the alveoli, and deflates when pressure in the alveoli exceeds pressure at the airway opening. The inspiratory muscles act on the chest wall to expand the volume of the thorax, decreasing pleural pressure and lowering pressure in the alveoli below pressure at the airway opening. In contrast, the expiratory muscles raise the alveolar gas pressure above pressure at the airway opening, leading to an outflow of gas from the lung.</p>
+
+    <p>The maximal pressures these sets of muscles can generate vary with the lung volume at which they operate. This variation is due to length-tension relationships in striated muscle sarcomeres and to changes in mechanical advantage as the angles of insertion change with lung volume (Fig. 296-1). Nonetheless, under normal conditions, the respiratory muscles are substantially “overpowered” for their roles and generate more than adequate force to drive the respiratory system to its stiffness extremes, as determined by the lung (total lung capacity [TLC]) or by chest wall or airway closure (residual volume [RV]); airway closure always prevents the adult lung from emptying completely under normal circumstances.</p>
+
+    <p>The excursion between full and minimal lung inflation is called <strong>vital capacity (VC)</strong> (Fig. 296-2). The VC is easy to measure, but it provides little information about the intrinsic properties of the respiratory system. As will become clear, it is much more useful for the clinician to consider TLC and RV individually.</p>
+
+    <figure class="fig" id="fig-296-1">
+      <img src="../assets/img/ch296/fig296-1.png" alt="A pressure-volume plot with pressure in cm H2O on the x-axis, from -40 to +40, and volume on both y-axes (vital capacity on the left, total lung capacity on the right, each 0 to 100%). Curves are drawn for the lung and the chest wall, plus a solid combined respiratory-system curve, with dashed reference lines marking functional residual capacity and residual volume." width="734" height="601">
+      <figcaption><b>Figure 296-1</b> Pressure-volume curves of the isolated lung, isolated chest wall, combined respiratory system, inspiratory muscles, and expiratory muscles. FRC, functional residual capacity; RV, residual volume; TLC, total lung capacity.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Read the x-axis as the pressure applied and the y-axis as the resulting volume. The lung curve is steepest (most compliant) at low-to-middle volumes and flattens at high volume; the chest wall curve does the opposite, stiffening as volume falls. The solid combined curve is their sum, and its flat ends mark the volumes at which the intact system becomes stiff — near RV below and TLC above. FRC is where the two recoils cancel.</p>
+      </aside>
+    </figure>
+
+    <figure class="fig" id="fig-296-2">
+      <img src="../assets/img/ch296/fig296-2.png" alt="A spirogram plotting volume against time: tidal breathing at functional residual capacity, then a maximal inspiration to total lung capacity and a slow maximal expiration to residual volume. Brackets label tidal volume, expiratory reserve volume, functional residual capacity, residual volume, vital capacity, and total lung capacity." width="695" height="410">
+      <figcaption><b>Figure 296-2</b> Spirogram demonstrating a slow vital capacity maneuver and various lung volumes.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>The trace begins with quiet tidal breathing around FRC, then takes a full breath to TLC and a slow, complete exhalation to RV. The vertical brackets are the volumes: tidal volume is the small excursion around FRC, expiratory reserve volume is the part below FRC, and vital capacity is the whole excursion from TLC down to RV. A spirogram shows these <em>changes</em> but not the absolute volume above the baseline.</p>
+      </aside>
+    </figure>
+
+    <div class="reveal" data-q="At FRC the pleural pressure is negative, yet airway pressure is 0 mmHg. How can both be true?">
+      <p>Because the lung and chest wall pull in opposite directions. The negative intrapleural pressure is exactly offset by a positive intrapulmonary (alveolar) pressure, so the pressure at the airway opening is 0 mmHg. FRC is the volume at which the outward recoil of the chest wall and the inward recoil of the lung are balanced.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="dynamics" data-toc="Flow-related properties">
+    <h2>Flow-Related Mechanical Properties—Dynamics</h2>
+    <p>The passive chest wall and active neuromuscular system both exhibit mechanical behaviours related to the rate of change of volume, but these behaviours become quantitatively important only at markedly supraphysiologic breathing frequencies (e.g., during high-frequency mechanical ventilation), and thus will not be addressed here. In contrast, the dynamic airflow properties of the lung substantially affect its ability to ventilate and contribute importantly to the work of breathing, and these properties are often deranged by disease.</p>
+
+    <p>As with the flow of any fluid (gas or liquid) in any tube, maintenance of airflow within the pulmonary airways requires a pressure gradient that falls along the direction of flow, the magnitude of which is determined by the flow rate and the frictional resistance to flow. During quiet tidal breathing, the pressure gradients driving inspiratory or expiratory flow are small owing to the very low frictional resistance of normal pulmonary airways — <strong>Raw, normally &lt;2 cmH<sub>2</sub>O/L/s</strong>.</p>
+
+    <p>However, during rapid exhalation, another phenomenon reduces flow below that which would have been expected if frictional resistance were the only impediment to flow. This phenomenon is called <strong>dynamic airflow limitation</strong>, and it occurs because the bronchial airways through which air is exhaled are collapsible rather than rigid (Fig. 296-3).</p>
+
+    <p>An important anatomic feature of the structure of the pulmonary airways is their tree-like branching pattern. While the individual airways in each successive generation, from most proximal (trachea) to most distal (respiratory bronchioles), are smaller than those of the parent generation, their number increases exponentially such that the summed cross-sectional area of the airways becomes very large toward the lung periphery. Because flow (volume/time) is constant along the airway tree, the velocity of airflow (flow/summed cross-sectional area) is much greater in the central airways than in the peripheral airways.</p>
+
+    <p>During exhalation, gas leaving the alveoli must therefore gain velocity as it proceeds toward the mouth. This acceleration reduces intraluminal gas pressure and airway transmural pressure, leading to a reduction in airway size. Referred to as the <dfn data-tip="A fall in lateral pressure as fluid velocity increases; here it narrows the collapsible airway during forced exhalation.">Bernoulli effect</dfn>, this process may be best appreciated in the example of the airplane: as the flow of air accelerates over the curved surface of its wings, it provides lift to the plane (Fig. 296-3). If an individual attempts to exhale more forcefully, the local velocity increases further (increasing “lift”) and airway size grows smaller, resulting in no net increase in flow. Under these circumstances, flow has reached its maximum possible value, or its <strong>flow limit</strong>.</p>
+
+    <figure class="fig" id="fig-296-3">
+      <img src="../assets/img/ch296/fig296-3.png" alt="A single plot of luminal area on the y-axis against transmural pressure on the x-axis, running from negative to positive, with a sigmoid curve. Three cross-sections of an airway are drawn at low, intermediate, and high transmural pressure, showing the lumen widening as pressure rises." width="500" height="348">
+      <figcaption><b>Figure 296-3</b> Luminal area versus transmural pressure relationship. Transmural pressure represents the pressure difference across the airway wall from inside to outside.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>At positive transmural pressure the airway is held open and its area changes little; as transmural pressure becomes negative the lumen collapses steeply. The sigmoid shape means that once the airway is on the steep part of the curve, a small further fall in transmural pressure causes a large loss of luminal area — the basis of dynamic airflow limitation.</p>
+      </aside>
+    </figure>
+
+    <p>Lungs normally exhibit such dynamic airflow limitation. This limitation can be assessed by spirometry, in which an individual inhales fully to TLC and then forcibly exhales to RV. Maximal expiratory flow at any lung volume is determined by gas density, airway cross-section and distensibility, elastic recoil pressure of the lung, and frictional pressure loss to the flow-limiting airway site. Under normal conditions, maximal expiratory flow falls with lung volume (Fig. 296-4), primarily because of the dependence of lung recoil pressure on lung volume (Fig. 296-1).</p>
+
+    <p>In <strong>pulmonary fibrosis</strong>, lung recoil pressure is increased at any lung volume, and thus the maximal expiratory flow is elevated when considered in relation to lung volume. Conversely, in <strong>emphysema</strong>, lung recoil pressure is reduced; this reduction is a principal mechanism by which maximal expiratory flows fall. Diseases that narrow the airway lumen at any transmural pressure (e.g., asthma or chronic bronchitis) or that cause excessive airway collapsibility (e.g., tracheomalacia) also reduce maximal expiratory flow.</p>
+
+    <p>The Bernoulli effect also applies during inspiration, but the more negative pleural pressures during inspiration lower the pressure outside of the airways, thereby increasing transmural pressure and promoting airway expansion. Thus, inspiratory airflow limitation seldom occurs due to diffuse pulmonary airway disease. Conversely, extrathoracic airway narrowing (e.g., due to a tracheal adenoma or posttracheostomy stricture) can lead to inspiratory airflow limitation (Fig. 296-4).</p>
+
+    <figure class="fig" id="fig-296-4">
+      <img src="../assets/img/ch296/fig296-4.png" alt="Five flow-volume loops (A to E) plotting flow (expiratory above, inspiratory below the horizontal volume axis) against volume between RV and TLC. A shows a normal loop; B a scooped obstructive loop; C fixed central airway obstruction with flat inspiratory and expiratory plateaus; D variable upper airway obstruction with a flattened inspiratory limb; E variable lower airway obstruction with a flattened expiratory limb." width="1056" height="762">
+      <figcaption><b>Figure 296-4</b> Flow-volume loops. A. Normal. B. Airflow obstruction. C. Fixed central airway obstruction (either above or below the thoracic inlet). D. Variable upper airway obstruction (above the thoracic inlet) E. Variable lower airway obstruction (below the thoracic inlet). RV, residual volume; TLC, total lung capacity.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Expiration is plotted above the horizontal axis and inspiration below it, with lung volume running from RV on the right to TLC on the left. A normal loop (A) has a sharp peak and a nearly straight descending expiratory limb; obstruction (B) produces a concave “scoop”. Plateaus, rather than scoops, indicate a fixed or variable obstruction of a large airway, and the side of the plateau tells you whether the lesion is inspiratory or expiratory.</p>
+      </aside>
+    </figure>
+
+    <aside class="callout pearl">
+      <p class="callout-title">Clinical pearl</p>
+      <p>Dynamic airflow limitation is normal — it is why a forced expiratory manoeuvre is effort-independent once flow limitation is reached. Disease makes it worse by lowering recoil (emphysema) or by narrowing or destabilising the airway (asthma, chronic bronchitis, tracheomalacia).</p>
+    </aside>
+
+    <div class="reveal" data-q="Once maximal expiratory flow is reached, why does exhorting the patient to blow harder not increase it?">
+      <p>Because the airways are collapsible. Greater effort raises pleural pressure, but it also raises the pressure surrounding the intrathoracic airways and increases gas velocity at the flow-limiting segment. The Bernoulli effect narrows that segment further, so the extra driving pressure is dissipated across the collapse and flow stays at its maximum — the flow limit.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="work" data-toc="Work of breathing">
+    <h2>The Work of Breathing</h2>
+    <p>In health, the elastic (volume change-related) and dynamic (flow-related) loads that must be overcome to ventilate the lungs at rest are small, and the work required of the respiratory muscles is minimal. However, the work of breathing can increase considerably due to a metabolic requirement for substantially increased ventilation, an abnormally increased mechanical load, or both.</p>
+
+    <p>The rate of ventilation is primarily set by the need to eliminate carbon dioxide, and thus ventilation increases during exercise (sometimes by <strong>&gt;20-fold</strong>) and during metabolic acidosis as a compensatory response. Naturally, the work rate required to overcome the elasticity of the respiratory system increases with both the depth and the frequency of tidal breaths, while the work required to overcome the dynamic load increases with total ventilation. A modest increase of ventilation is most efficiently achieved by increasing tidal volume but not RR, which is the normal ventilatory response to lower-level exercise. At higher levels of exercise, deep breathing persists, but RR also increases.</p>
+
+    <p>The work of breathing also increases when disease reduces the compliance of the respiratory system or increases the resistance to airflow. The former occurs commonly in diseases of the lung parenchyma (interstitial processes or fibrosis, alveolar filling diseases such as pulmonary edema or pneumonia, or substantial lung resection), and the latter occurs in obstructive airway diseases such as asthma, chronic bronchitis, emphysema, and cystic fibrosis.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Compliance falls — elastic work rises</h4>
+        <ul>
+          <li>Interstitial lung disease or fibrosis</li>
+          <li>Alveolar filling: pulmonary edema, pneumonia</li>
+          <li>Substantial lung resection</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Resistance rises — flow work rises</h4>
+        <ul>
+          <li>Asthma</li>
+          <li>Chronic bronchitis</li>
+          <li>Emphysema</li>
+          <li>Cystic fibrosis</li>
+        </ul>
+      </div>
+    </div>
+
+    <p>Furthermore, severe airflow obstruction can functionally reduce the compliance of the respiratory system by leading to <strong>dynamic hyperinflation</strong>. In this scenario, expiratory flows slowed by the obstructive airways disease may be insufficient to allow complete exhalation during the expiratory phase of tidal breathing; as a result, the “functional residual capacity (FRC)” from which the next breath is inhaled is greater than the static FRC. With repetition of incomplete exhalations of each tidal breath, the operating FRC becomes dynamically elevated, sometimes to a level that approaches TLC. At these high lung volumes, the respiratory system is much less compliant than at normal breathing volumes, and thus the elastic work of each tidal breath is also increased. The dynamic pulmonary hyperinflation that accompanies severe airflow obstruction causes patients to sense <strong>difficulty in inhaling</strong> — even though the root cause of this pathophysiologic abnormality is expiratory airflow obstruction.</p>
+
+    <aside class="callout key">
+      <p class="callout-title">Key point</p>
+      <p>In severe obstruction the patient feels breathless while breathing <em>in</em>. The extra work is created by air that cannot get <em>out</em>: each breath starts from a progressively higher FRC, on the stiff upper part of the pressure-volume curve.</p>
+    </aside>
+
+    <div class="reveal" data-q="Why does a patient with severe expiratory airflow obstruction complain mainly of difficulty breathing in?">
+      <p>Because incomplete exhalation leaves the operating FRC higher after each breath — dynamic hyperinflation. At that high volume the respiratory system is much less compliant, so the inspiratory muscles must generate much more pressure to take the next breath. The expiratory obstruction is the cause; the inspiratory effort is the symptom.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="adequacy" data-toc="Adequacy of ventilation">
+    <h2>Adequacy of Ventilation</h2>
+    <p>As noted above, the respiratory control system that sets the rate of ventilation responds to chemical signals, including arterial CO<sub>2</sub> and oxygen tensions and blood pH, and to volitional needs, such as the need to inhale deeply before playing a long phrase on the trumpet. Disturbances in ventilation are discussed in Chap. 307. The focus of this chapter is on the relationship between ventilation of the lung and CO<sub>2</sub> elimination.</p>
+
+    <p>At the end of each tidal exhalation, the conducting airways are filled with alveolar gas that did not reach the mouth when expiratory flow stopped. During the ensuing inhalation, fresh gas immediately enters the airway tree at the mouth, but the gas first entering the alveoli at the start of inhalation is that same alveolar gas in the conducting airways that had just left the alveoli. Accordingly, fresh gas does not enter the alveoli until the volume of the conducting airways has been inspired.</p>
+
+    <aside class="callout def">
+      <p class="callout-title">Definition</p>
+      <p><strong>Anatomic dead space (VD)</strong> — the volume of the conducting airways. Quiet breathing with tidal volumes smaller than the anatomic dead space introduces no fresh gas into the alveoli at all; only that part of the inspired tidal volume (VT) that is greater than the VD introduces fresh gas into the alveoli.</p>
+    </aside>
+
+    <p>The dead space can be further increased <strong>functionally</strong> if some of the inspired tidal volume is delivered to a part of the lung that receives no pulmonary blood flow and thus cannot contribute to gas exchange (e.g., the portion of the lung distal to a large pulmonary embolus). In this situation, exhaled minute ventilation (V̇<sub>E</sub> = VT × RR) includes a component of dead space ventilation (V̇<sub>D</sub> = VD × RR) and a component of fresh gas alveolar ventilation (V̇<sub>A</sub> = [VT − VD] × RR). Carbon dioxide elimination from the alveoli is equal to V̇<sub>A</sub> times the difference in CO<sub>2</sub> fraction between inspired air (essentially zero) and alveolar gas (typically <strong>~5.6%</strong> after correction for humidification of inspired air, corresponding to <strong>40 mmHg</strong>).</p>
+
+    <div class="widget" id="w-vent">
+      <div class="w-head"><span class="w-badge">Airway model</span><h4>Minute, dead-space and alveolar ventilation</h4></div>
+      <div class="w-body">
+        <p class="w-note">V̇<sub>E</sub> = VT × RR; V̇<sub>D</sub> = VD × RR; V̇<sub>A</sub> = [VT − VD] × RR.</p>
+      </div>
+    </div>
+
+    <p>In the steady state, the alveolar fraction of CO<sub>2</sub> is equal to metabolic CO<sub>2</sub> production divided by alveolar ventilation. Because alveolar and arterial CO<sub>2</sub> tensions are equal, and because the respiratory controller normally strives to maintain arterial PCO<sub>2</sub> (PaCO<sub>2</sub>) at <strong>~40 mmHg</strong>, the adequacy of alveolar ventilation is reflected in PaCO<sub>2</sub>. If the PaCO<sub>2</sub> falls much below 40 mmHg, <strong>alveolar hyperventilation</strong> is present; if the PaCO<sub>2</sub> exceeds 40 mmHg, <strong>alveolar hypoventilation</strong> is present. <strong>Ventilatory failure</strong> is characterised by extreme alveolar hypoventilation.</p>
+
+    <p>In vivo, the production and clearance of CO<sub>2</sub> can be assessed through sampling of the arterial and central venous blood. CO<sub>2</sub> clearance can also be estimated noninvasively using capnography. Capnography enables visualisation of respirophasic changes in CO<sub>2</sub> concentration at the airway opening, which at end of a tidal breath (EtCO<sub>2</sub>) provides an estimate of ventilation.</p>
+
+    <p>As a consequence of oxygen uptake of alveolar gas into capillary blood, alveolar oxygen tension falls below that of inspired gas. The rate of oxygen uptake (determined by the body’s metabolic oxygen consumption) is related to the average rate of metabolic CO<sub>2</sub> production, and their ratio — the “respiratory quotient” (R = V̇<sub>CO2</sub>/V̇<sub>O2</sub>) — depends largely on the fuel being metabolised. For a typical American diet, R is usually around <strong>0.85</strong>. Together, these phenomena allow the estimation of alveolar oxygen tension, according to the following relationship, known as the <strong>alveolar gas equation</strong>:</p>
+
+    <p class="formula"><b>PAO<sub>2</sub> = FIO<sub>2</sub> × (Pbar − PH<sub>2</sub>O) − PaCO<sub>2</sub>/R</b></p>
+
+    <p>The alveolar gas equation also highlights the influences of inspired oxygen fraction FIO<sub>2</sub>, barometric pressure (Pbar), and vapor pressure of water (PH<sub>2</sub>O = <strong>47 mmHg</strong> at <strong>37°C</strong>) in addition to alveolar ventilation (which sets PaCO<sub>2</sub>) in determining PAO<sub>2</sub>. An implication of the alveolar gas equation is that severe arterial hypoxemia rarely occurs as a pure consequence of alveolar hypoventilation at sea level while an individual is breathing air. The potential for alveolar hypoventilation to induce severe hypoxemia with otherwise normal lungs increases as Pbar falls with increasing altitude.</p>
+
+    <div class="widget" id="w-alveolar">
+      <div class="w-head"><span class="w-badge">Airway model</span><h4>Alveolar gas equation calculator</h4></div>
+      <div class="w-body">
+        <p class="w-note">PAO<sub>2</sub> = FIO<sub>2</sub> × (Pbar − 47) − PaCO<sub>2</sub>/R. The water-vapour pressure is fixed at 47 mmHg (37°C).</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A patient at sea level on room air has PaCO2 55 mmHg and no lung disease. Why is severe hypoxaemia unusual?">
+      <p>Because the alveolar gas equation subtracts PaCO2/R from the inspired oxygen term. Even at PaCO2 55 mmHg the fall in PAO2 is modest at a barometric pressure of about 760 mmHg; hypoventilation alone becomes a much more important cause of hypoxaemia as barometric pressure falls with altitude.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="gas-exchange" data-toc="Gas exchange">
+    <h2>GAS EXCHANGE</h2>
+    <p>Ventilation delivers fresh gas, but gas exchange also requires that oxygen and CO<sub>2</sub> cross the alveolar membrane and that ventilation and perfusion be matched across millions of alveoli. This part of the chapter takes those two requirements in turn — diffusion, then ventilation/perfusion heterogeneity — and shows how each can fail.</p>
+    <div class="reveal" data-q="If the alveolar membrane is extremely thin and diffusion is rapid, why can gas exchange still fail?">
+      <p>Because diffusion is only one of the requirements. Gas exchange also fails when inspired oxygen tension is low, when alveolar ventilation is inadequate, or — most commonly in lung disease — when ventilation and perfusion are mismatched. Diffusion limitation itself is rare.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="diffusion" data-toc="Diffusion">
+    <h2>Diffusion</h2>
+    <p>For oxygen to be delivered to the peripheral tissues, it must pass from alveolar gas into alveolar capillary blood by diffusing through the alveolar membrane. The aggregate alveolar membrane is highly optimised for this process, with a very large surface area and minimal thickness. Diffusion through the alveolar membrane is so efficient in the human lung that in most circumstances hemoglobin of a red blood cell becomes fully oxygen saturated by the time the cell has travelled just <strong>one-third the length</strong> of the alveolar capillary.</p>
+
+    <p>Thus, the uptake of alveolar oxygen is ordinarily limited by the amount of blood transiting the alveolar capillaries rather than by the rapidity with which oxygen can diffuse across the membrane; consequently, oxygen uptake from the lung is said to be <dfn data-tip="Uptake is limited by blood flow, not by the speed of diffusion across the membrane.">“perfusion limited”</dfn> rather than diffusion limited. CO<sub>2</sub> also equilibrates rapidly across the alveolar membrane. Therefore, the oxygen and CO<sub>2</sub> tensions in capillary blood leaving a normal alveolus are essentially equal to those in alveolar gas.</p>
+
+    <p>Only in rare circumstances (e.g., at high altitude or in high-performance athletes exerting maximal effort) is oxygen uptake from normal lungs diffusion limited. Diffusion limitation can also occur in interstitial lung disease if substantially thickened alveolar walls remain perfused.</p>
+
+    <aside class="callout key">
+      <p class="callout-title">Key point</p>
+      <p>Normal oxygen uptake is <strong>perfusion limited</strong>: the red cell is fully saturated one-third of the way along the capillary, so more blood flow — not more diffusion time — is what limits uptake. Diffusion limitation becomes relevant only when the membrane is thickened <em>and</em> still perfused, or when transit time is very short.</p>
+    </aside>
+  </section>
+
+  <section class="sec" id="vq" data-toc="V/Q heterogeneity">
+    <h2>Ventilation/Perfusion Heterogeneity</h2>
+    <p>As noted above, for gas exchange to be most efficient, ventilation (V̇) to each individual alveolus (among the millions of alveoli) should match perfusion (Q̇) to its accompanying capillaries. Because of the differential effects of gravity on lung mechanics and blood flow throughout the lung and because of differences in airway and vascular architecture among various respiratory paths, there is minor ventilation/perfusion heterogeneity even in the normal lung; however, V̇/Q̇ heterogeneity can be particularly marked in disease.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Extreme 1 — dead space</h4>
+        <p>Ventilation of unperfused lung distal to a pulmonary embolus. Ventilation of the physiologic dead space is “wasted” in the sense that it does not contribute to gas exchange.</p>
+      </div>
+      <div>
+        <h4>Extreme 2 — shunt</h4>
+        <p>Perfusion of nonventilated lung (a “shunt”), which allows venous blood to pass through the lung unaltered.</p>
+      </div>
+    </div>
+
+    <p>When mixed with fully oxygenated blood leaving other well-ventilated lung units, shunted venous blood disproportionately lowers the mixed arterial PaO<sub>2</sub> as a result of the nonlinear oxygen content versus PO2 relationship of hemoglobin (Fig. 296-5). Furthermore, the resulting arterial hypoxemia is <strong>refractory to supplemental inspired oxygen</strong>. The reason is that (1) raising the inspired FIO<sub>2</sub> has no effect on alveolar gas tensions in nonventilated alveoli and (2) while raising inspired FIO<sub>2</sub> increases PAO<sub>2</sub> in ventilated alveoli, the oxygen content of blood exiting ventilated units increases only slightly, as hemoglobin will already have been nearly fully saturated. Furthermore, the solubility of oxygen in plasma is quite small, and in normobaric conditions, the dissolved amount of oxygen in blood offers little additional physiologic benefit.</p>
+
+    <p>A more common occurrence than the two extreme examples given above is a <strong>widening of the distribution of ventilation/perfusion ratios</strong>; such V̇/Q̇ heterogeneity is a common consequence of lung disease. In this circumstance, perfusion of relatively underventilated alveoli results in the incomplete oxygenation of exiting blood. When mixed with well-oxygenated blood leaving higher V̇/Q̇ regions, this partially reoxygenated blood disproportionately lowers arterial PaO<sub>2</sub>, although to a lesser extent than does a similar perfusion fraction of blood leaving regions of pure shunt. In addition, in contrast to shunt regions, inhalation of supplemental oxygen raises the PaO<sub>2</sub> even in relatively underventilated low V̇/Q̇ regions, and so the arterial hypoxemia induced by V̇/Q̇ heterogeneity is typically <strong>responsive to oxygen therapy</strong> (Fig. 296-5).</p>
+
+    <figure class="fig" id="fig-296-5">
+      <img src="../assets/img/ch296/fig296-5.png" alt="Four schematic diagrams in a 2 by 2 grid (Shunt and V/Q Heterogeneity, each at FIO2 = 0.21 and at FIO2 = 1) showing a bifurcating airway with two alveoli and their end-capillary oxygen values, mixed venous blood at 40 mmHg (75%), and the resulting mixed arterial oxygen tension and saturation: 55 mmHg (87.5%) and 56 mmHg (88%) for shunt, and 58 mmHg (89.5%) and 350 mmHg (100%) for V/Q heterogeneity." width="1284" height="1065">
+      <figcaption><b>Figure 296-5</b> Influence of air versus oxygen breathing on mixed arterial oxygenation in shunt and ventilation/perfusion heterogeneity. Partial pressure of oxygen (mmHg) and oxygen saturations are shown for mixed venous blood, for end capillary blood (normal vs affected alveoli), and for mixed arterial blood. Fio2, fraction of inspired oxygen; V̇/Q̇, ventilation/perfusion.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>In each panel, blood arrives at 40 mmHg (75% saturated). Compare the two rows: raising FIO<sub>2</sub> from 0.21 to 1 barely changes the mixed arterial value in shunt (55 → 56 mmHg), because the shunted blood never sees the extra oxygen. In V̇/Q̇ heterogeneity the same manoeuvre raises mixed arterial oxygen from 58 to 350 mmHg, because the low V̇/Q̇ units can still respond.</p>
+      </aside>
+    </figure>
+
+    <p>In sum, arterial hypoxemia can be caused by substantial reduction of inspired oxygen tension, severe alveolar hypoventilation, perfusion of relatively underventilated (low V̇/Q̇) or completely unventilated (shunt) lung regions, and, in very unusual circumstances, limitation of gas diffusion.</p>
+
+    <aside class="callout key">
+      <p class="callout-title">Key point</p>
+      <p>Shunt and low V̇/Q̇ differ in their response to oxygen. Shunt is refractory because the blood bypasses ventilated alveoli; low V̇/Q̇ often improves because raising FIO<sub>2</sub> still raises alveolar PO<sub>2</sub> in the underventilated units.</p>
+    </aside>
+
+    <div class="reveal" data-q="Why does supplemental oxygen usually correct hypoxaemia caused by low V̇/Q̇ units but not hypoxaemia caused by a true shunt?">
+      <p>Low V̇/Q̇ units are still ventilated, so raising FIO<sub>2</sub> raises their alveolar and arterial PO<sub>2</sub>. In a true shunt the alveoli are not ventilated at all, so their alveolar gas tension does not change; the shunted blood keeps its low oxygen content and continues to depress the mixed arterial value. The already near-saturated blood from ventilated units cannot carry much more oxygen.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="pathophysiology" data-toc="Pathophysiology">
+    <h2>PATHOPHYSIOLOGY</h2>
+    <p>Although many diseases injure the respiratory system, this system responds to injury in relatively few ways. For this reason, the pattern of physiologic abnormalities may or may not provide sufficient information by which to discriminate among conditions.</p>
+
+    <p>Figure 296-6 lists abnormalities in pulmonary function testing that are typically found in a number of common respiratory disorders and highlights the simultaneous occurrence of multiple physiologic abnormalities. The coexistence of some of these respiratory disorders results in more complex superposition of these abnormalities. Methods to measure respiratory system function clinically are described later in this chapter.</p>
+
+    <figure class="fig" id="fig-296-6">
+      <img src="../assets/img/ch296/fig296-6.png" alt="A grid with five columns (restriction from increased lung elastic recoil, chest wall abnormality, respiratory muscle weakness, acute asthma, severe emphysema) and rows for TLC, FRC, RV, FVC, FEV1, Raw, and DlCO, showing percentage-of-predicted values for every row except Raw, which shows absolute values (1.0, 1.0, 1.0, 2.5, 1.5). FEV1 is split into pre-bronchodilator and post-bronchodilator values in the asthma and emphysema columns. Below each column is a small flow-volume loop showing that condition’s typical pattern, including tidal breathing." width="1154" height="712">
+      <figcaption><b>Figure 296-6</b> Common abnormalities of pulmonary function (see text). Pulmonary function values are expressed as a percentage of normal predicted values, except for Raw, which is expressed as cmH<sub>2</sub>O/L/s (normal, &lt;2 cmH<sub>2</sub>O/L/s). The figures at the bottom of each column show the typical configuration of flow-volume loops in each condition, including the flow-volume relationship during tidal breathing. b.d., bronchodilator; DlCO diffusion capacity of lung for carbon monoxide; FEV1, forced expiratory volume in 1 s; FRC, functional residual capacity; FVC, forced vital capacity; Raw, airways resistance; RV, residual volume; TLC, total lung capacity.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Each column is one disease and each row one measurement, with values as a percentage of predicted except Raw (absolute, normal &lt;2 cmH<sub>2</sub>O/L/s). Read down a column to see which volumes fall and which rise; read across a row to see what distinguishes the conditions. The small loops at the bottom translate the numbers into a shape.</p>
+      </aside>
+    </figure>
+
+    <div class="widget" id="w-pft">
+      <div class="w-head"><span class="w-badge">Airway model</span><h4>Classify the pulmonary function pattern</h4></div>
+      <div class="w-body">
+        <p class="w-note">A set of values from Figure 296-6 appears; choose the pattern it represents. Percent predicted except Raw (cmH<sub>2</sub>O/L/s).</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="Why can two different diseases produce the same reduction in FVC?">
+      <p>Because FVC is a final common pathway. Fibrosis reduces FVC by lowering TLC; muscle weakness reduces it because TLC is low and RV is high; emphysema and asthma reduce it by raising RV. The pattern across all lung volumes, flows and DlCO — not FVC alone — distinguishes them.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="ipf" data-toc="Restriction: fibrosis">
+    <h2>Ventilatory Restriction due to Increased Elastic Recoil—Example: Idiopathic Pulmonary Fibrosis</h2>
+    <p>Idiopathic pulmonary fibrosis raises lung recoil at all lung volumes, thereby lowering TLC, FRC, and RV as well as forced vital capacity (FVC).</p>
+
+    <div class="cards">
+      <div class="card"><span class="tag">Volumes</span><h4>Small lung</h4><p>TLC, FRC, RV and FVC are all reduced because recoil is increased at every volume.</p></div>
+      <div class="card"><span class="tag">Flows</span><h4>High for the volume</h4><p>Maximal expiratory flows are reduced from normal values but are elevated when considered in relation to lung volumes. Increased flow occurs because the increased recoil drives greater maximal flow at any volume and because airway diameters are relatively increased by greater radially outward traction on bronchi by the stiff parenchyma. For the same reason, airway resistance is normal.</p></div>
+      <div class="card"><span class="tag">Diffusion</span><h4>Low DlCO</h4><p>Destruction of the pulmonary capillaries by the fibrotic process results in a marked reduction in diffusing capacity.</p></div>
+      <div class="card"><span class="tag">Oxygenation</span><h4>Often severe hypoxaemia</h4><p>Persistent perfusion of alveolar units that are relatively underventilated — because of fibrosis of nearby (and mechanically linked) lung, and because those units are already stretched to their maximum volume with little further increase in volume with inspiration.</p></div>
+    </div>
+
+    <p>The flow-volume loop looks like a miniature version of a normal loop but is shifted toward lower absolute lung volumes and displays maximal expiratory flows that are increased for any given volume over the normal tracing.</p>
+
+    <div class="reveal" data-q="A patient with IPF has a low FVC. Why may the FEV1/FVC ratio be normal or even high rather than reduced?">
+      <p>Because there is no airflow obstruction. The FEV1 falls in proportion with the FVC, and maximal expiratory flows are increased for the lung volume: greater recoil drives flow, and greater radial traction holds the bronchi open. The restriction shows in the low TLC, not in a low ratio.</p>
+    </div>
+
+    <aside class="callout note">
+      <p class="callout-title">Pattern in one line</p>
+      <p>Restriction with <em>high</em> recoil: low TLC/FRC/RV/FVC, high flow at any given volume, normal Raw, low DlCO.</p>
+    </aside>
+  </section>
+
+  <section class="sec" id="obesity" data-toc="Restriction: chest wall">
+    <h2>Ventilatory Restriction due to Chest Wall Abnormality—Example: Moderate Obesity</h2>
+    <p>As the size of the average American continues to increase, this pattern may become the most common of pulmonary function abnormalities. In moderate obesity, the outward recoil of the chest wall is blunted by the weight of chest wall adipose tissue and the space occupied by intraabdominal fat. In this situation, preserved inward recoil of the lung overbalances the reduced outward recoil of the chest wall, and FRC falls.</p>
+
+    <ul>
+      <li>Because respiratory muscle strength and lung recoil remain normal, <strong>TLC is typically unchanged</strong> (although it may fall in massive obesity) and <strong>RV is normal</strong> (but may be reduced in massive obesity).</li>
+      <li><strong>Mild hypoxaemia</strong> may be present due to perfusion of alveolar units that are poorly ventilated because of airway closure in dependent portions of the lung during breathing near the reduced FRC.</li>
+      <li><strong>Flows remain normal</strong>, as does the diffusion capacity of the lung for carbon monoxide (DlCO), unless obstructive sleep apnea (which often accompanies obesity) and associated chronic intermittent hypoxemia have induced pulmonary arterial hypertension — in which case DlCO may be low.</li>
+    </ul>
+
+    <div class="reveal" data-q="Why does FRC fall in moderate obesity while TLC usually stays normal?">
+      <p>FRC is the balance point between the outward recoil of the chest wall and the inward recoil of the lung. Adipose tissue blunts the outward chest wall recoil, so that balance is reached at a lower volume. TLC is limited by lung recoil and respiratory muscle strength, both of which remain normal in moderate obesity — so TLC is typically unchanged, though it may fall in massive obesity.</p>
+    </div>
+
+    <aside class="callout note">
+      <p class="callout-title">Pattern in one line</p>
+      <p>Restriction from the chest wall: low FRC, normal TLC and RV, normal flows and Raw; DlCO may be low if obesity-related OSA has caused pulmonary hypertension.</p>
+    </aside>
+  </section>
+
+  <section class="sec" id="myasthenia" data-toc="Restriction: muscle weakness">
+    <h2>Ventilatory Restriction due to Reduced Muscle Strength—Example: Myasthenia Gravis</h2>
+    <p>In this circumstance, FRC remains normal, as both lung recoil and passive chest wall recoil are normal. However, TLC is low and RV is elevated because respiratory muscle strength is insufficient to push the passive respiratory system fully toward either volume extreme.</p>
+
+    <p>Caught between the low TLC and the elevated RV, FVC and forced expiratory volume in 1 s (FEV1) are reduced as <strong>“innocent bystanders.”</strong> As airway size and lung vasculature are unaffected, both Raw and DlCO are normal. Oxygenation is normal unless weakness becomes so severe that the patient has insufficient strength to reopen collapsed alveoli during sighs, with resulting atelectasis.</p>
+
+    <div class="reveal" data-q="In myasthenia gravis the airways and lung parenchyma are normal, yet FVC and FEV1 are both reduced. Why?">
+      <p>Because the FVC is the excursion between TLC and RV, and weakness compresses that excursion from both ends: the patient cannot push the passive system fully to TLC, and cannot push it fully down to RV. The low FVC and FEV1 are “innocent bystanders” of the reduced vital capacity, not evidence of airway or parenchymal disease — Raw and DlCO stay normal.</p>
+    </div>
+
+    <aside class="callout note">
+      <p class="callout-title">Pattern in one line</p>
+      <p>Restriction from weak muscles: normal FRC, low TLC, high RV, low FVC and FEV1 as bystanders, normal Raw and DlCO; oxygenation is normal unless atelectasis supervenes.</p>
+    </aside>
+  </section>
+
+  <section class="sec" id="asthma" data-toc="Obstruction: asthma">
+    <h2>Airflow Obstruction due to Decreased Airway Diameter—Example: Acute Asthma</h2>
+    <p>During an episode of acute asthma, luminal narrowing due to smooth muscle constriction as well as inflammation and thickening within the small- and medium-sized bronchi raises frictional resistance and reduces airflow. “Scooping” of the flow-volume loop is caused by reduction of airflow, especially at lower lung volumes.</p>
+
+    <p>Often, airflow obstruction can be improved through the administration of short-acting β<sub>2</sub>-adrenergic or muscarinic agonists acutely, or by treatment with longer-acting β<sub>2</sub>-adrenergic or muscarinic agonists, inhaled corticosteroids, and new systemically administered biologic immunotherapies chronically.</p>
+
+    <ul>
+      <li><strong>TLC</strong> usually remains normal (although elevated TLC is sometimes seen in long-standing asthma), but <strong>FRC may be dynamically elevated</strong>.</li>
+      <li><strong>RV</strong> is often increased due to exaggerated airway closure at low lung volumes, and this elevation of RV reduces FVC.</li>
+      <li>Because central airways are narrowed, <strong>airway resistance (Raw) is usually elevated</strong>.</li>
+      <li><strong>Mild arterial hypoxaemia</strong> is often present due to perfusion of relatively underventilated alveoli distal to obstructed airways (and is responsive to oxygen supplementation), but <strong>DlCO is normal or mildly elevated</strong>.</li>
+    </ul>
+
+    <div class="reveal" data-q="Why does the mild hypoxaemia of acute asthma usually correct with supplemental oxygen, when the hypoxaemia of a true shunt does not?">
+      <p>Because the alveoli distal to obstructed airways are still ventilated — they are low V̇/Q̇ units, not shunt. Raising the inspired FIO<sub>2</sub> still raises their alveolar PO<sub>2</sub> and so the arterial PO<sub>2</sub>. In a true shunt the alveoli receive no ventilation at all, so extra oxygen never reaches them.</p>
+    </div>
+
+    <aside class="callout note">
+      <p class="callout-title">Putting it together</p>
+      <p>A patient arrives wheezing. Spirometry shows a scooped flow-volume loop, a raised RV with a reduced FVC, elevated Raw and mild hypoxaemia that corrects with oxygen. TLC is normal and DlCO is normal or mildly high — the picture of acute asthma rather than emphysema.</p>
+    </aside>
+
+    <aside class="callout note">
+      <p class="callout-title">Pattern in one line</p>
+      <p>Obstruction from narrowed airways: normal TLC, high FRC and RV, low FEV1/FVC with scooping, high Raw, normal or mildly elevated DlCO, oxygen-responsive hypoxaemia.</p>
+    </aside>
+  </section>
+
+  <section class="sec" id="emphysema" data-toc="Obstruction: emphysema">
+    <h2>Airflow Obstruction due to Decreased Elastic Recoil—Example: Severe Emphysema</h2>
+    <p>Loss of lung elastic recoil in severe emphysema results in pulmonary hyperinflation, of which <strong>elevated TLC is the hallmark</strong>.</p>
+
+    <ul>
+      <li><strong>FRC</strong> is more severely elevated due to both loss of lung elastic recoil and dynamic hyperinflation.</li>
+      <li><strong>RV</strong> is very severely elevated because of airway closure and because exhalation toward RV may take so long that RV cannot be reached before the patient must inhale again.</li>
+      <li>Both <strong>FVC and FEV1</strong> are markedly decreased — the former because of the severe elevation of RV, the latter because loss of lung elastic recoil reduces the pressure driving maximal expiratory flow and also reduces tethering open of small intrapulmonary airways.</li>
+      <li>The flow-volume loop demonstrates <strong>marked scooping</strong>, with an initial transient spike of flow attributable largely to expulsion of air from collapsing central airways at the onset of forced exhalation.</li>
+      <li>Otherwise the central airways remain relatively unaffected, so <strong>Raw is normal in “pure” emphysema</strong>.</li>
+    </ul>
+
+    <aside class="callout def">
+      <p class="callout-title">Definition</p>
+      <p><strong>Auto-PEEP</strong> (auto–positive end-expiratory pressure) — the positive end-expiratory alveolar pressure that occurs when a new breath is initiated before the lung volume is allowed to return to FRC. It is the same phenomenon as dynamic hyperinflation.</p>
+    </aside>
+
+    <p>Loss of alveolar surface and capillaries in the alveolar walls reduces <strong>DlCO</strong>; however, because poorly ventilated emphysematous acini are also poorly perfused (due to loss of their capillaries), arterial hypoxaemia usually is not seen at rest until emphysema becomes very severe. However, during exercise, PaO<sub>2</sub> may fall precipitously if extensive destruction of the pulmonary vasculature prevents a sufficient increase in cardiac output and mixed venous oxygen content falls substantially. Under these circumstances, any venous admixture through low V̇/Q̇ units has a particularly marked effect in lowering mixed arterial oxygen tension.</p>
+
+    <aside class="callout note">
+      <p class="callout-title">Pattern in one line</p>
+      <p>Obstruction from lost recoil: high TLC, very high FRC and RV, low FEV1/FVC with marked scooping and an early spike, normal Raw, low DlCO; resting hypoxaemia usually only when very severe.</p>
+    </aside>
+
+    <div class="reveal" data-q="Why is Raw often normal in pure emphysema even though the patient has severe airflow obstruction?">
+      <p>Because the obstruction is not caused by narrowed central airways. Loss of elastic recoil reduces the pressure driving maximal expiratory flow and reduces tethering of small intrapulmonary airways. The central airways themselves are relatively unaffected, so their measured resistance is normal.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="functional" data-toc="Functional measurements">
+    <h2>FUNCTIONAL MEASUREMENTS</h2>
+    <p>The patterns above are inferred from a small set of bedside and laboratory tests. The rest of the chapter describes how each is performed and what it actually measures — lung volumes, airflow, respiratory muscle strength, diffusing capacity and arterial blood gases.</p>
+  </section>
+
+  <section class="sec" id="ventilatory-function" data-toc="Ventilatory function">
+    <h2>Measurement of Ventilatory Function</h2>
+
+    <h3>LUNG VOLUMES</h3>
+    <p>Figure 296-2 demonstrates a spirometry tracing in which the volume of air entering or exiting the lung is plotted over time. In a slow vital capacity maneuver, the patient inhales from FRC, fully inflating the lungs to TLC, and then exhales slowly to RV; VC, the difference between TLC and RV, represents the maximal excursion of the respiratory system.</p>
+
+    <p>Spirometry discloses relative volume changes during these maneuvers but <strong>cannot reveal the absolute volumes</strong> at which they occur. To determine absolute lung volumes, two approaches are commonly used: inert gas dilution and body plethysmography.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Inert gas dilution</h4>
+        <p>A known amount of a nonabsorbable inert gas (usually helium or neon) is inhaled in a single large breath or is rebreathed from a closed circuit; the inert gas is diluted by the gas resident in the lung at the time of inhalation, and its final concentration reveals the volume of resident gas contributing to the dilution.</p>
+        <p><strong>Drawback:</strong> regions of the lung that ventilate poorly (e.g., due to airflow obstruction) may not receive much inspired inert gas and so do not contribute to its dilution. Therefore, inert gas dilution (especially in the single-breath method) often <em>underestimates</em> true lung volumes.</p>
+      </div>
+      <div>
+        <h4>Body plethysmography</h4>
+        <p>FRC is determined by measuring the compressibility of gas within the chest, which is proportional to the volume of gas being compressed. The patient sits in a body plethysmograph (a chamber usually made of transparent plastic to minimize claustrophobia) and, at the end of a normal tidal breath (i.e., when lung volume is at FRC), is instructed to pant against a closed shutter, thus periodically compressing air within the lung slightly.</p>
+        <p>Pressure fluctuations at the mouth and volume fluctuations within the body box (equal but opposite to those in the chest) are determined, and from these measurements the thoracic gas volume is calculated by means of <strong>Boyle’s law (P1V1 = P2V2)</strong>.</p>
+      </div>
+    </div>
+
+    <p>Once FRC is obtained, TLC and RV are calculated by adding the value for inspiratory capacity and subtracting the value for expiratory reserve volume, respectively (both values having been obtained during spirometry) (Fig. 296-2).</p>
+
+    <p>The most important determinants of healthy individuals’ lung volumes are <strong>height, age, and sex</strong>, but there is considerable additional normal variation beyond that accounted for by these parameters. In practice, a mean “normal” value is predicted by multivariate regression equations using height, age, and sex, and the patient’s value is divided by the predicted value to determine <strong>“percent predicted.”</strong></p>
+
+    <p>For most measures of lung function, <strong>85–115% of the predicted value can be normal</strong>; however, in health, the various lung volumes tend to scale together. For example, if one is “normal big” with a TLC 110% of the predicted value, all other lung volumes and spirometry values will also approximate 110% of their respective predicted values. This pattern is particularly helpful in evaluating airflow, as discussed below.</p>
+
+    <div class="reveal" data-q="Why does single-breath inert gas dilution often underestimate lung volume in severe airflow obstruction?">
+      <p>Because poorly ventilated regions may not receive much of the inspired inert gas, so they do not contribute to its dilution. The measured dilution volume then reflects only the well-ventilated lung and falls short of the true lung volume. Body plethysmography, which measures gas compressibility, does not have this blind spot.</p>
+    </div>
+
+    <aside class="beyond" data-kind="correction" data-date="2024" data-label="Correction · 2024">
+      <p>The book treats 85–115% of predicted as normal. Current ERS/ATS interpretation instead uses GLI reference equations and z-scores, with the lower limit of normal at z = −1.64 (the fifth percentile); a fixed FEV1/FVC ratio of 0.70 disregards the age-related fall in the ratio, so it overdiagnoses obstruction in the elderly and underdiagnoses it in the young.</p>
+      <a class="source" href="https://jbp.org.br/details/4061/en-US">Albuquerque ALP et al. New spirometry recommendations from the Brazilian Thoracic Association – 2024 update. J Bras Pneumol 2024;50(6):e20240169</a>
+    </aside>
+
+    <h3>AIR FLOW</h3>
+    <p>As noted above, spirometry plays a key role in lung volume determination. Even more often, spirometry is used to measure airflow, which reflects the dynamic properties of the lung. During an FVC maneuver, the patient inhales to TLC and then exhales rapidly and forcefully to RV; this method ensures that flow limitation has been achieved, so that the precise effort made has little influence on actual flow.</p>
+
+    <p>The total amount of air exhaled is the <strong>FVC</strong>, and the amount of air exhaled in the first second is the <strong>FEV1</strong>; the FEV1 is a flow rate, revealing volume change per time. Like lung volumes, an individual’s maximal expiratory flows should be compared with predicted values based on height, age, and sex. While the FEV1/FVC ratio is typically reduced in airflow obstruction, this condition can also reduce FVC by raising RV, sometimes rendering the FEV1/FVC ratio <strong>“artifactually normal”</strong> with the erroneous implication that airflow obstruction is absent.</p>
+
+    <p>The relationships among volume, flow, and time during spirometry are best displayed in two plots — the spirogram (volume vs time) and the flow-volume loop (flow vs volume) (Fig. 296-4). In conditions that cause airflow obstruction, the site of obstruction is sometimes correlated with the shape of the flow-volume loop. In diseases that cause lower airway obstruction, such as asthma and emphysema, flows decrease more rapidly with declining lung volumes, leading to a characteristic scooping of the flow-volume loop. In contrast, fixed upper-airway obstruction typically leads to inspiratory and/or expiratory flow plateaus (Fig. 296-4).</p>
+
+    <h3>RESPIRATORY MUSCLE STRENGTH</h3>
+    <p>To measure respiratory muscle strength, the patient is instructed to exhale or inhale with maximal effort against a closed shutter while pressure is monitored at the mouth. Pressures <strong>&gt;±60 cmH<sub>2</sub>O</strong> at FRC are considered adequate and make it unlikely that respiratory muscle weakness accounts for any other resting ventilatory dysfunction that is identified.</p>
+
+    <p>A more sensitive and better tolerated approach to identify inspiratory muscle weakness is performing spirometry in the supine position. This position increases diaphragmatic work by neutralizing the assistance of gravity. FVC in normal subjects decreases approximately <strong>3–8%</strong> from upright to supine position, and patients with diaphragmatic weakness, hemidiaphragmatic paralysis, or neuromuscular disease suffer decrements from <strong>10 to &gt;25%</strong>.</p>
+
+    <div class="reveal" data-q="A patient’s FVC falls from 2.4 L upright to 1.9 L supine. Is that within normal postural change?">
+      <p>No. The fall is 0.5 L, about 21%, well beyond the approximately 3–8% seen in normal subjects and into the 10 to &gt;25% range that suggests diaphragmatic weakness, hemidiaphragmatic paralysis or neuromuscular disease.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="gas-measure" data-toc="Gas exchange measurements">
+    <h2>Measurement of Gas Exchange</h2>
+
+    <h3>DIFFUSING CAPACITY (DLCO)</h3>
+    <p>This test uses a small (and safe) amount of carbon monoxide (CO) to measure gas exchange across the alveolar membrane during a <strong>10-s breath hold</strong>. CO in exhaled breath is analyzed to determine the quantity of CO crossing the alveolar membrane and combining with hemoglobin in red blood cells. This “single-breath diffusing capacity” (DlCO) value:</p>
+
+    <ul>
+      <li>increases with the surface area available for diffusion and the amount of hemoglobin within the capillaries;</li>
+      <li>varies inversely with alveolar membrane thickness.</li>
+    </ul>
+
+    <div class="compare">
+      <div>
+        <h4>DlCO is decreased by</h4>
+        <ul>
+          <li>Diseases that thicken or destroy alveolar membranes — pulmonary fibrosis, emphysema</li>
+          <li>Curtailment of the pulmonary vasculature — pulmonary hypertension</li>
+          <li>Reduced alveolar capillary hemoglobin — anemia</li>
+        </ul>
+      </div>
+      <div>
+        <h4>DlCO may be elevated in</h4>
+        <ul>
+          <li>Asthma</li>
+          <li>Polycythemia</li>
+          <li>Pulmonary hemorrhage</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A patient with severe anaemia has a low DlCO but a normal chest CT. Does the low DlCO prove interstitial lung disease?">
+      <p>No. DlCO measures the whole diffusion pathway: surface area, membrane thickness and the amount of hemoglobin in the capillaries. Severe anaemia lowers alveolar capillary hemoglobin and so lowers DlCO even with normal lungs. That is why the interpretation must take hemoglobin and pulmonary vasculature into account.</p>
+    </div>
+
+    <aside class="callout pearl">
+      <p class="callout-title">Clinical pearl</p>
+      <p>DlCO measures the whole diffusion pathway — membrane, surface area and capillary hemoglobin. A low value therefore does not by itself mean interstitial disease; anemia and pulmonary vascular disease do the same thing.</p>
+    </aside>
+  </section>
+
+  <section class="sec" id="abg" data-toc="Arterial blood gases">
+    <h2>Arterial Blood Gases</h2>
+    <p>The effectiveness of gas exchange can be assessed by measuring the partial pressures of oxygen and CO<sub>2</sub> in a sample of blood obtained by arterial puncture. The oxygen content of blood (CaO<sub>2</sub>) depends on arterial saturation (%O2Sat), which is set by PaO<sub>2</sub>, pH, and PaCO<sub>2</sub> according to the oxyhemoglobin dissociation curve.</p>
+
+    <p>CaO<sub>2</sub> can also be measured by oximetry (see below):</p>
+
+    <p class="formula"><b>CaO<sub>2</sub> (mL/dL) = 1.39 (mL/dL) × [hemoglobin] (g) × %O2Sat + 0.003 (mL/dL/mmHg) × PaO<sub>2</sub> (mmHg)</b></p>
+
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">1.39 (mL/dL) × [hemoglobin] (g)</span>; it should read 1.39 (mL O<sub>2</sub>/g Hb) × [hemoglobin] (g/dL) × %O2Sat (some texts use 1.34 for the same constant). The constant is in mL O<sub>2</sub> per gram of hemoglobin and hemoglobin concentration is in g/dL, so as printed the units do not cancel to the mL/dL of the left-hand side.</p>
+      <a class="source" href="https://www.meddean.luc.edu/lumen/meded/medicine/skills/abg/les1text.htm">Loyola University Chicago, Stritch School of Medicine, “Arterial Blood Gas Analysis, Lesson 1”</a>
+    </aside>
+
+    <p>If hemoglobin saturation alone needs to be determined, this task can be accomplished noninvasively with <strong>pulse oximetry</strong>.</p>
+
+    <div class="reveal" data-q="Why does the CaO2 equation have two terms, and what does the second one contribute?">
+      <p>The first term is oxygen bound to hemoglobin — the dominant amount — and depends on hemoglobin concentration and saturation. The second term is oxygen dissolved in plasma and is small: 0.003 mL/dL per mmHg of PaO<sub>2</sub>. It matters only at very high PaO<sub>2</sub>, such as when breathing supplemental oxygen.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="acknowledgment" data-toc="Acknowledgment">
+    <h2>Acknowledgment</h2>
+    <p>Edward T. Naureckas and Julian Solway contributed to this chapter in the 21st edition and some material from that chapter has been retained here.</p>
+  </section>
+
+  <section class="sec" id="further-reading" data-toc="Further reading">
+    <h2>FURTHER READING</h2>
+    <details class="more">
+      <summary>Further reading <span class="hint">10 references</span></summary>
+      <div class="body">
+        <ul>
+          <li>Alotaibi NM et al: Mild airways obstruction: Spirometer diagnostic pitfalls. Curr Opin Pulm Med 30:121, 2024.</li>
+          <li>Bates JH: Systems physiology of the airways in health and obstructive pulmonary disease. Wiley Interdiscip Rev Sys Biol Med 8:423, 2016.</li>
+          <li>Haverkamp HC, Balmain BN: Ventilatory response to exercise by age, sex, and health status. Curr Sports Med Rep 23:79, 2024.</li>
+          <li>Hughes JM et al: Effect of lung volume on the distribution of pulmonary blood flow in man. Respir Physiol 4:58, 1968.</li>
+          <li>Macklem PT, Murphy BR: The forces applied to the lung in health and disease. Am J Med 57:371, 1974.</li>
+          <li>Pederson OF, Ingram RH: Configuration of maximal expiratory flow-volume curve: Model experiments with physiologic implications. J Appl Physiol 58:1305, 1985.</li>
+          <li>Prange HD: <em>Respiratory Physiology: Understanding Gas Exchange.</em> New York, Chapman and Hill, 1996.</li>
+          <li>Weibel ER: Morphometric estimation of pulmonary diffusion capacity, I. Model and method. Respir Physiol 11:54, 1970.</li>
+          <li>West JB: <em>Respiratory Physiology, The Essentials,</em> 9th ed. Philadelphia, Lippincott Williams &amp; Wilkins, 2012.</li>
+          <li>Wiley Online Library: Comprehensive physiology: The respiratory system. Available from http://www.comprehensivephysiology.com/WileyCDA/Section/id-420557.html. Accessed August 12, 2016.</li>
+        </ul>
+      </div>
+    </details>
+  </section>
+
+  <section class="review" id="review">
+    <div class="review-head"><h2>Review this page</h2></div>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Disturbances of Respiratory Function">
+      [
+        {"q": "What are the three independently functioning components of the respiratory system?", "a": "The lung (including airways), the neuromuscular system, and the chest wall — which includes everything that is not lung or active neuromuscular system, including the respiratory muscle mass, abdomen and heart."},
+        {"q": "What defines functional residual capacity (FRC)?", "a": "The passive resting volume at which the outward recoil of the chest wall is balanced exactly by the inward recoil of the lung."},
+        {"q": "What is transpulmonary pressure?", "a": "Alveolar pressure minus pleural pressure (P_alveolus – P_pleura); the pressure distending the lung."},
+        {"q": "Why does the passive respiratory system follow a sigmoid pressure-volume curve?", "a": "Because lung stiffness dominates at high volumes, chest wall stiffness (or airway closure) dominates at low volumes, and the system is compliant in the middle range where tidal breathing occurs."},
+        {"q": "What causes dynamic airflow limitation during forced exhalation?", "a": "The Bernoulli effect in collapsible airways: rising gas velocity lowers intraluminal and transmural pressure, narrowing the airway until further effort produces no further flow."},
+        {"q": "What is the normal value of airway resistance (Raw)?", "a": "Normally less than 2 cmH2O/L/s."},
+        {"q": "What determines maximal expiratory flow at a given lung volume?", "a": "Gas density, airway cross-section and distensibility, elastic recoil pressure of the lung, and frictional pressure loss to the flow-limiting airway site."},
+        {"q": "What is dynamic hyperinflation and why does it increase work?", "a": "Incomplete exhalation leaves the operating FRC progressively higher, sometimes approaching TLC; at these high volumes the respiratory system is much less compliant, so the elastic work of each breath rises."},
+        {"q": "What is anatomic dead space?", "a": "The volume of the conducting airways; fresh gas does not reach the alveoli until this volume has been inspired."},
+        {"q": "Write the relationship between minute, dead-space and alveolar ventilation.", "a": "V̇E = VT × RR; V̇D = VD × RR; V̇A = [VT − VD] × RR."},
+        {"q": "What PaCO2 defines alveolar hypoventilation, and what is ventilatory failure?", "a": "PaCO2 above 40 mmHg indicates alveolar hypoventilation; ventilatory failure is extreme alveolar hypoventilation."},
+        {"q": "Write the alveolar gas equation.", "a": "PAO2 = FIO2 × (Pbar − PH2O) − PaCO2/R, with PH2O = 47 mmHg at 37°C and R usually around 0.85 on a typical American diet."},
+        {"q": "Why is normal oxygen uptake called perfusion limited?", "a": "Hemoglobin is fully saturated after the red cell travels only one-third of the alveolar capillary, so uptake is limited by blood flow rather than by diffusion speed."},
+        {"q": "When can diffusion limitation occur?", "a": "At high altitude, in high-performance athletes at maximal effort, and in interstitial lung disease when thickened alveolar walls remain perfused."},
+        {"q": "Why is shunt-induced hypoxaemia refractory to supplemental oxygen?", "a": "Nonventilated alveoli do not receive the extra oxygen, and blood leaving ventilated units is already nearly saturated, so it cannot carry much more."},
+        {"q": "Which lung volumes are reduced in idiopathic pulmonary fibrosis, and what happens to DlCO?", "a": "TLC, FRC, RV and FVC are all reduced; maximal flows are high for the lung volume, Raw is normal, and DlCO is markedly reduced."},
+        {"q": "What is the lung volume pattern in moderate obesity?", "a": "FRC falls; TLC is typically unchanged (may fall in massive obesity) and RV is normal (may be reduced in massive obesity); flows and DlCO are normal unless obesity-related OSA has caused pulmonary hypertension."},
+        {"q": "What is the lung volume pattern in myasthenia gravis?", "a": "FRC is normal, TLC is low and RV is elevated; FVC and FEV1 fall as innocent bystanders, while Raw and DlCO are normal."},
+        {"q": "What distinguishes severe emphysema from asthma on pulmonary function testing?", "a": "Emphysema raises TLC, FRC and RV and lowers DlCO with normal Raw; asthma leaves TLC normal, raises Raw and RV, and has normal or mildly elevated DlCO."},
+        {"q": "How is FRC measured by body plethysmography?", "a": "By measuring gas compressibility in the chest while the patient pants against a closed shutter; thoracic gas volume is calculated with Boyle’s law (P1V1 = P2V2)."},
+        {"q": "What postural fall in FVC suggests inspiratory muscle weakness?", "a": "A fall from 10 to more than 25% from upright to supine; normal subjects fall only about 3–8%."}
+      ]
+      </script>
+      <script type="application/json" class="quiz" data-title="Self-test · Disturbances of Respiratory Function">
+      [
+        {"q": "A patient has a low FEV1/FVC ratio with a normal TLC and a high RV. Which pattern is most likely?", "options": ["Restriction due to increased elastic recoil", "Obstruction due to decreased airway diameter", "Restriction due to respiratory muscle weakness", "Normal pulmonary function"], "answer": 1, "explain": "Obstruction with a normal TLC and elevated RV fits airway narrowing such as asthma. Increased recoil would lower TLC, muscle weakness would lower TLC and raise RV with normal Raw, and the ratio is abnormal so the study is not normal."},
+        {"q": "A 60-year-old with progressive dyspnoea has TLC 60% predicted, FRC 60%, RV 60%, FVC 60%, FEV1 75%, Raw 1.0 cmH2O/L/s and DlCO 60%. Which diagnosis fits?", "options": ["Moderate obesity", "Severe emphysema", "Idiopathic pulmonary fibrosis", "Acute asthma"], "answer": 2, "explain": "All volumes are proportionally reduced with a normal Raw and a low DlCO — the restrictive pattern of increased elastic recoil. Emphysema raises TLC and RV and has low DlCO; obesity leaves TLC normal; asthma raises Raw."},
+        {"q": "Why does supplemental oxygen fail to correct hypoxaemia caused by a large shunt?", "options": ["Shunted blood never passes ventilated alveoli, and already-saturated blood cannot carry much more oxygen", "Oxygen cannot diffuse across a thickened membrane", "Carbon monoxide binds hemoglobin irreversibly", "The respiratory quotient falls below 0.8"], "answer": 0, "explain": "Shunt means perfusion of nonventilated lung. Raising FIO2 does not raise alveolar PO2 in those units, and blood from ventilated units is nearly fully saturated, so mixed arterial oxygen changes little. Diffusion limitation is a different mechanism."},
+        {"q": "At FRC, what is the airway pressure, and why?", "options": ["Positive, because the chest wall recoils inward", "Negative, because pleural pressure is negative", "0 mmHg, because negative intrapleural pressure is offset by positive intrapulmonary pressure", "Equal to alveolar pressure minus pleural pressure"], "answer": 2, "explain": "At FRC the inward recoil of the lung and the outward recoil of the chest wall balance. The negative pleural pressure is exactly offset by positive intrapulmonary pressure, giving an airway pressure of 0 mmHg."},
+        {"q": "A patient at sea level on room air has PaCO2 40 mmHg and, with R = 0.8, PAO2 about 99 mmHg by the alveolar gas equation. Which statement about the equation is correct?", "options": ["R is in the numerator, so a higher R lowers PAO2", "PH2O is 47 mmHg at 37°C and is subtracted from barometric pressure", "FIO2 multiplies the PaCO2 term", "Barometric pressure has no effect at sea level"], "answer": 1, "explain": "PAO2 = FIO2 × (Pbar − PH2O) − PaCO2/R. PH2O is 47 mmHg at 37°C and is subtracted from Pbar; R is in the denominator; FIO2 multiplies the inspired oxygen term, not PaCO2."},
+        {"q": "A patient with long-standing asthma has a normal TLC, an elevated RV and a raised Raw. Which additional finding would be most consistent?", "options": ["A DlCO of 40% predicted", "A DlCO that is normal or mildly elevated", "A TLC of 130% predicted", "A Raw of 0.8 cmH2O/L/s"], "answer": 1, "explain": "In asthma DlCO is normal or mildly elevated. A DlCO of 40% suggests emphysema, a TLC of 130% suggests emphysema, and a Raw of 0.8 is normal rather than elevated."},
+        {"q": "Which set of findings is most typical of severe emphysema?", "options": ["TLC 130%, RV 310%, Raw 1.5 cmH2O/L/s, DlCO 40%", "TLC 60%, RV 60%, Raw 1.0 cmH2O/L/s, DlCO 60%", "TLC 95%, FRC 65%, Raw 1.0 cmH2O/L/s, DlCO 95%", "TLC 75%, RV 120%, Raw 1.0 cmH2O/L/s, DlCO 80%"], "answer": 0, "explain": "Emphysema is the obstructive pattern with loss of recoil: high TLC and very high RV, normal-to-low Raw, and low DlCO. The other options describe fibrosis, obesity and muscle weakness respectively."},
+        {"q": "Which statement best explains why the FEV1/FVC ratio can be misleading in airflow obstruction?", "options": ["The ratio is unaffected by lung volume", "Obstruction can reduce FVC by raising RV, making the ratio look artifactually normal", "The ratio measures diffusion rather than airflow", "A raised FVC always accompanies obstruction"], "answer": 1, "explain": "If obstruction raises RV and lowers FVC, the FEV1/FVC ratio may appear normal even though airflow is obstructed. That is why the pattern across all lung volumes and the flow-volume shape matter."},
+        {"q": "A patient's FVC falls from 3.0 L upright to 2.4 L supine — a 20% fall. What is the best interpretation?", "options": ["A normal postural change of 3–8%", "A technical error, because supine spirometry is not valid", "Findings consistent with diaphragmatic weakness or neuromuscular disease", "Evidence of a large shunt"], "answer": 2, "explain": "Normal subjects fall about 3–8%; a 10 to more than 25% fall suggests diaphragmatic weakness, hemidiaphragmatic paralysis or neuromuscular disease. Supine spirometry is a valid and sensitive test."},
+        {"q": "Which change most directly increases the work of breathing in severe airflow obstruction?", "options": ["A fall in DlCO", "Dynamic hyperinflation raising the operating FRC toward TLC", "A rise in hemoglobin concentration", "A fall in respiratory quotient"], "answer": 1, "explain": "Incomplete exhalation progressively raises the operating FRC, sometimes toward TLC, where the respiratory system is much less compliant — so each breath costs more elastic work. DlCO and hemoglobin do not set the mechanical load."}
+      ]
+      </script>
+    </div>
+  </section>
+
+</main>
+</div>
+</body>
+</html>

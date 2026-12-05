@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="en" data-part="7">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 309 · Lung Transplantation — Harrison’s 22e · Part 7</title>
+<meta name="description" content="Who to refer and when, how to screen donors, what the operation and early immunosuppression involve, and how rejection and infection are managed over the life of a lung transplant.">
+<meta name="theme-color" content="#f1f6f3">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch309-s1.js"></script>
+<style>
+  #w-referral .w-choices button { flex: 1 1 130px; text-align: center; }
+  #w-donor .w-check span { flex: 1 1 auto; }
+  #w-donor .donor-block { margin-top: 14px; }
+  #w-donor h5 { margin: 4px 0 8px; font: 600 14px/1.3 var(--sans); color: var(--ink-soft); }
+  @media (max-width: 640px) {
+    #w-donor .w-grid > div:last-child { order: -1; }
+    #w-donor .donor-block:first-child { margin-top: 0; }
+  }
+</style>
+</head>
+<body data-ch="309" data-section="ch309-s1" data-root="..">
+<div class="layout">
+<main class="chapter" id="main">
+
+  <header class="chapter-hero" id="top" data-num="309">
+    <p class="eyebrow">Part 7 · Chapter 309 · Page 1 of 1</p>
+    <h1>Lung Transplantation</h1>
+    <p class="authors">Lung Transplantation · Hilary J. Goldberg, Hari R. Mallidi</p>
+    <div class="hero-meta">
+      <span class="chip">⏱ ~25 min</span>
+      <span class="chip">3 tables</span>
+      <span class="chip">2 interactive tools</span>
+      <a class="chip" href="#review">Flashcards &amp; quiz ↓</a>
+    </div>
+    <p class="hero-lede">Lung transplantation is the treatment of last resort for advanced lung disease, and the internist’s job is to recognise the patient early enough to get them evaluated — before the trajectory of decline closes the window. This page follows a candidate from referral through allocation, donor selection, the operation and a lifetime of rejection and infection surveillance.</p>
+  </header>
+
+  <ul class="objectives" aria-label="What you will be able to do">
+    <li>Apply the book’s disease-specific thresholds to decide when to refer a patient and when to list them.</li>
+    <li>Separate absolute from relative contraindications, and explain why renal function matters so much.</li>
+    <li>Screen a potential donor against the ideal criteria and the absolute contraindications to donation.</li>
+    <li>Describe the recipient operation, the choice between cardiopulmonary bypass and ECMO, and the induction regimen.</li>
+    <li>Recognise primary graft dysfunction, acute and chronic rejection, and the infection risks that persist for life.</li>
+  </ul>
+
+  <div class="tldr">
+    <h2>The big ideas</h2>
+    <ol>
+      <li>Timing is driven by the trajectory of disease, not a single absolute threshold — but each disease has its own suggested markers.</li>
+      <li>The lung allocation system changed in 2023 from the LAS to the Composite Allocation Score (CAS), which weighs access and efficiency as well as survival.</li>
+      <li>The vast majority of donor lungs used in practice fall outside the “ideal” criteria; the real screen is for absolute contraindications and for function that can be assessed or rehabilitated.</li>
+      <li>Primary graft dysfunction is ischaemia–reperfusion injury, not infection or rejection; severe PGD at 72 h carries an increased mortality risk and is a risk factor for chronic lung allograft dysfunction.</li>
+      <li>Long-term survival is limited by chronic lung allograft dysfunction (CLAD), whose classic form is obliterative bronchiolitis, and by infection.</li>
+    </ol>
+  </div>
+
+  <section class="sec" id="indications" data-toc="Indications and timing">
+    <h2>END-STAGE LUNG DISEASE AND INDICATIONS FOR LUNG TRANS<wbr>PLANTATION</h2>
+    <p>The <dfn data-tip="The score used in the United States to rank candidates for lung transplant allocation.">Lung Allocation Score</dfn> (LAS) was implemented in 2005 for the purpose of prioritising organ allocation. In this model, the United Network for Organ Sharing (UNOS) divides advanced lung disease diagnoses into four categories.</p>
+
+    <div class="cards">
+      <div class="card"><span class="tag">A</span><h4>Obstructive lung disease</h4><p>Includes non–cystic fibrosis-related bronchiectasis and obliterative bronchiolitis.</p></div>
+      <div class="card"><span class="tag">B</span><h4>Pulmonary vascular disease</h4><p>Disease of the pulmonary circulation, including pulmonary hypertension and pulmonary veno-occlusive disease.</p></div>
+      <div class="card"><span class="tag">C</span><h4>Cystic fibrosis</h4><p>A separate allocation category; historically, an FEV<sub>1</sub> of ~30% predicted triggered consideration for evaluation.</p></div>
+      <div class="card"><span class="tag">D</span><h4>Restrictive lung disease</h4><p>Includes idiopathic pulmonary fibrosis, the most common restrictive lung disease.</p></div>
+    </div>
+
+    <p>Historically, obstructive lung disease was the most common indication for transplantation. After the implementation of the LAS system, idiopathic pulmonary fibrosis (IPF), the most common restrictive lung disease, has become an increasingly frequent indication. In 2023, UNOS transitioned to the lung <strong>Composite Allocation Score (CAS)</strong> system in the United States.</p>
+
+    <aside class="callout key">
+      <p class="callout-title">What the CAS adds</p>
+      <p>The CAS is designed to incorporate factors beyond survival, including ethical considerations such as access and practical considerations such as efficiency, as well as efforts to optimise survival. It moves allocation toward continuous prioritisation rather than hard category cut-offs.</p>
+    </aside>
+
+    <p>Prior to the era of antifibrotic therapy, the average life expectancy from the time of diagnosis of IPF was 3–5 years, making patients with this disease the cohort to experience most clearly a survival benefit from lung transplantation. As a result, the LAS prioritises patients with IPF. Similarly, patients who experience secondary effects of their lung disease — including pulmonary hypertension, right heart dysfunction and hypercarbia — are prioritised for allocation and should be considered for referral for transplant evaluation irrespective of other markers of disease severity.</p>
+
+    <p>Generally, the trajectory of decline and evolution of disease are key indicators of the appropriate timing of referral and listing for lung transplantation, rather than absolute thresholds of disease severity. However, suggested guidelines for referral have been elucidated for specific disease states. For example, in chronic obstructive pulmonary disease — the most common obstructive lung disease for which transplantation is considered — the Body-Mass Index, Airflow Obstruction, Dyspnea, and Exercise Capacity (BODE) Index is often used as a marker of disease severity, with an index of 5 being an appropriate indication for referral for evaluation, and 7 for listing for transplantation.</p>
+
+    <p>Other suggested markers for transplant consideration in obstructive lung disease include pulmonary function test (PFT) data, such as a forced expiratory volume in 1 s (FEV<sub>1</sub>) of &lt;25% predicted. The frequency and severity of exacerbations of disease should also be considered in determining the appropriate timing of referral.</p>
+
+    <div class="stats">
+      <div class="stat"><span class="n">5</span><span class="l">BODE index that indicates referral for evaluation</span></div>
+      <div class="stat"><span class="n">7</span><span class="l">BODE index that indicates listing for transplantation</span></div>
+      <div class="stat"><span class="n">&lt;25%</span><span class="l">FEV<sub>1</sub> predicted — an additional marker in obstructive disease</span></div>
+    </div>
+
+    <p>With the marked advances in medical therapy for pulmonary vascular disease over the past decade, transplantation for pulmonary vascular disease has become less frequent but is still an important consideration for patients who progress despite, or are refractory to, treatment. Functional assessments, such as New York Heart Association class III or IV limitations, and haemodynamic measurements, such as cardiac index &lt;2 L/min per m<sup>2</sup>, would suggest consideration for evaluation and listing. Patients with diagnoses generally poorly responsive to therapy, such as pulmonary veno-occlusive disease, should be referred early for evaluation.</p>
+
+    <p>Patients with cystic fibrosis (CF) have historically been considered for evaluation when the FEV<sub>1</sub> reaches ~30% predicted. However, with the exciting development of therapies targeting the CF transmembrane receptor, providers should keep in mind the potential for improvement in pulmonary function after treatment initiation. Despite this potential for pharmacotherapeutic response, referral and completion of testing should be considered so that patients are prepared for listing should they fail to see improvement or experience worsening of disease on therapy, and for patients who do not qualify for treatment.</p>
+
+    <p>Moreover, patients who experience acceleration of acute exacerbation rate, recurrent haemoptysis, worsening functional and/or nutritional status, or colonisation with resistant bacteria should also be assessed for transplantation irrespective of pulmonary function results.</p>
+
+    <aside class="callout pearl">
+      <p class="callout-title">Clinical pearl</p>
+      <p>For CF, the FEV<sub>1</sub> of ~30% predicted is a historical trigger for evaluation, not a gate. Red flags — faster exacerbations, haemoptysis, falling function or nutrition, resistant organisms — justify assessment whatever the spirometry says.</p>
+    </aside>
+
+    <p>Despite treatment progress with the development of antifibrotic therapy for IPF and other progressive fibrosing interstitial lung diseases, these therapies do not reverse the disease but only slow the rate of lung function decline. Therefore, transplant referral for patients with IPF and other fibrosing lung diseases should still be considered at the time of diagnosis. Forced vital capacity &lt;80% predicted or diffusing capacity for carbon monoxide &lt;40% predicted, failure to respond to medical therapy, decline in pulmonary function tests on therapy, and functional decline are additional indications for transplant consideration in patients with other restrictive lung diseases.</p>
+
+    <div class="widget" id="w-referral">
+      <div class="w-head"><span class="w-badge">Airway model</span><h4>Refer, list or keep watching?</h4></div>
+      <div class="w-body"><!-- filled by assets/js/chapters/ch309-s1.js --></div>
+    </div>
+
+    <div class="reveal" data-q="A patient with COPD has a BODE index of 6. Should they be listed for transplant today?">
+      <p>Not automatically. The book sets 5 as an appropriate indication for referral for evaluation and 7 for listing. A score of 6 means refer now — the evaluation will establish comorbidity, frailty and function — while listing follows once the index reaches 7. Other markers, such as FEV<sub>1</sub> &lt;25% predicted or frequent, severe exacerbations, also enter the timing decision.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="contraindications" data-toc="Contraindications">
+    <h2>CONTRA<wbr>INDICATIONS TO LUNG TRANS<wbr>PLANTATION</h2>
+
+    <div class="table-block" id="table-309-1">
+      <p class="table-cap"><span class="t-label">Table 309-1</span><span class="t-title">Contraindications to Lung Transplantation</span></p>
+      <table class="data">
+        <thead>
+          <tr>
+            <th scope="col" aria-label="Category"></th>
+            <th scope="col">ABSOLUTE CONTRAINDICATIONS</th>
+            <th scope="col">RELATIVE CONTRAINDICATIONS</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Surgical considerations</td>
+            <td>Anatomic abnormalities not amenable to transplant procedure</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>Age</td>
+            <td></td>
+            <td>&gt;65 years</td>
+          </tr>
+          <tr>
+            <td>Functional status</td>
+            <td>Immobility, inability to participate in physical therapy/rehabilitation</td>
+            <td>Limited functional status as defined by 6-minute walk distance</td>
+          </tr>
+          <tr>
+            <td rowspan="4">Medical comorbidities</td>
+            <td>Untreatable, irreversible organ dysfunction</td>
+            <td>Chronic kidney disease</td>
+          </tr>
+          <tr>
+            <td>Active malignancy or malignancy with insufficient remission period</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>Active bacterial bloodstream infection</td>
+            <td>Infection resistant to treatment or of high risk for posttransplant morbidity/mortality (<i>Burkholderia cenocepacia</i>, <i>Mycobacterium abscessus</i>)</td>
+          </tr>
+          <tr>
+            <td>Uncontrolled viral infection (HIV, hepatitis)</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>Nutritional</td>
+            <td></td>
+            <td>BMI &lt;18 or &gt;30–35</td>
+          </tr>
+          <tr>
+            <td rowspan="3">Psychosocial</td>
+            <td>Untreatable, irreversible psychiatric disorder with potential to impact transplant outcome</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>Active substance abuse</td>
+            <td>Limited social supports</td>
+          </tr>
+          <tr>
+            <td>Other circumstances that would impede ability to participate in and comply with posttransplant care</td>
+            <td>History of noncompliance with medical treatment</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="table-note">Notes: Abbreviations: BMI, body mass index; HIV, human immunodeficiency virus.</p>
+    </div>
+
+    <h3>Absolute Contraindications</h3>
+    <p>As experience with lung transplantation increases, and as lung allocation policy has prioritised patients with higher acuity of disease and with diseases affecting older age groups, recipient selection criteria have become more liberal compared to prior eras. While published guidelines suggest absolute and relative contraindications to transplantation, these criteria are in constant evolution, and each program ultimately establishes its own selection algorithms based upon clinical expertise, experience, program size and resources, and referral patterns.</p>
+
+    <p>Examples of absolute contraindications to lung transplantation (Table 309-1) include anatomic and technical considerations that would affect the ability to complete the transplant procedure, such as chest wall or spinal deformities or malacia of the large airways. Surgical input is critical in making such determinations. In addition, untreatable and/or irreversible organ dysfunction may preclude isolated lung transplantation. Cirrhosis of the liver, uncorrectable disease of the coronary arteries not amenable to combined surgical intervention during the transplant procedure, or other forms of uncorrectable atherosclerotic or vascular disease may make transplantation too high risk for consideration. Renal dysfunction is of particular concern given the known nephrotoxicity of calcineurin inhibitors, which are the mainstay of posttransplant immune suppression.</p>
+
+    <aside class="callout key">
+      <p class="callout-title">Why the kidney decides so much</p>
+      <p>The very drugs that prevent rejection — calcineurin inhibitors — are nephrotoxic. Untreatable organ dysfunction is an absolute contraindication, and chronic kidney disease is listed as a relative one, so renal function sits at the centre of candidate selection.</p>
+    </aside>
+
+    <h3>Relative Contraindications</h3>
+    <p>Age in and of itself is typically not a contraindication to transplantation at most centres. However, older patients with significant medical comorbidities may be at prohibitive risk for transplantation, and functional status and frailty may worsen in this setting. Published analyses of the Scientific Registry of Transplant Recipients, a comprehensive database of transplant outcomes, have consistently shown that functional capacity, as assessed by 6-minute walk distance, is inversely correlated with both wait list and posttransplant mortality. As a result, most programs utilise some assessment of functional status as a criterion for transplant candidacy.</p>
+
+    <p>Frailty, independent of walk distance, has also been recognised increasingly as a marker of poor outcome after lung transplantation and can be assessed using a number of instruments, including the Short Physical Performance Battery (SPPB), Fried Frailty Phenotype (FFP), and others. Most studies utilising these instruments have been conducted at single centres. While both SPPB and FFP have been shown to correlate with the LAS, FFP has a stronger correlation, and SPPB and FFP may not correlate with each other. The Lung Transplant Frailty Scale (LT-FS) incorporates body composition and serum biomarker measurements and has been demonstrated to be a better predictor of outcomes in the lung transplant population compared to other assessments.</p>
+
+    <div class="cards two">
+      <div class="card"><span class="tag">Function</span><h4>6-minute walk distance</h4><p>Inversely correlated with both wait-list and posttransplant mortality in registry analyses, so most programs assess functional status formally.</p></div>
+      <div class="card"><span class="tag">Frailty</span><h4>SPPB, FFP and LT-FS</h4><p>Both SPPB and FFP correlate with the LAS, FFP more strongly; the LT-FS adds body composition and serum biomarkers and predicts outcomes better still.</p></div>
+    </div>
+
+    <p>Patients with a history of malignancy are generally required to have experienced a period of remission prior to consideration for transplantation. The necessary length of disease-free survival should be determined in the context of the type of malignancy, stage at diagnosis, and likelihood of recurrence, and often varies by program.</p>
+
+    <p>A history of respiratory infection and colonisation with resistant organisms is of particular concern in the CF and bronchiectasis populations, although it could affect patients with any advanced lung disease and a history of respiratory infection. Data on outcomes in the presence of resistant <i>Pseudomonas aeruginosa</i> infection are conflicting, but, in general, patients who have demonstrated a response to an antimicrobial regimen, even if colonised with resistant organisms, can be considered for transplantation.</p>
+
+    <p><i>Burkholderia cepacia</i> complex, another group of gram-negative organisms that can infect patients with CF, also presents a unique concern for transplantation. Data show that <i>B. cenocepacia</i> (formerly known as Genomovar III) portends the highest risk after transplant, often leading to bacteraemia, abscess formation, and early mortality. <i>B. dolosa</i> and <i>B. gladioli</i> may cause similar posttransplant complications. Patients colonised with other <i>Burkholderia</i> species appear to have posttransplant outcomes comparable with the noncolonised population. Published guidelines suggest that those programs offering transplantation to patients colonised with <i>B. cenocepacia</i> do so under a research structure and after a specific discussion of the risks of transplantation in this setting with the patients.</p>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall</p>
+      <p>Do not treat “resistant organism” as a single category. Resistant <i>Pseudomonas</i> that responds to treatment may still allow transplant; <i>B. cenocepacia</i> carries the highest posttransplant risk of bacteraemia, abscess and early death, and programs that accept it do so under a research structure after a specific risk discussion.</p>
+    </aside>
+
+    <p>Other infectious considerations in lung transplant candidates include mycobacterial infections, particularly with rapidly growing organisms such as <i>M. abscessus</i>, which can lead to chronic, refractory infections and infections of the chest wall. In the case of fungal infection, assessment of the pathogenicity of the organism, resistance patterns, and, in some cases, responsiveness to pretransplant treatment is beneficial in determining the safety of transplantation.</p>
+
+    <p>A history of viral infections such as hepatitis and human immunodeficiency virus (HIV) is generally not considered a contraindication to transplantation. Demonstration of adequate control of infection and responsiveness to therapy are important in preparation for transplantation, and development of a treatment plan that minimises toxicity and drug interactions, in consultation with transplant pharmacy, should be completed prior to placement on the wait list. Collaborative assessment with transplant infectious disease experts is beneficial whenever the infectious history is a concern for transplant safety.</p>
+
+    <p>Nutritional status is another important element to assess in determining candidacy for lung transplantation. Nutritional status has been shown to have a U-shaped relationship with transplant outcomes, with increased mortality risk associated with both underweight (body mass index [BMI] &lt;18) and obesity (specifically BMI &gt;35). Consultation with nutritional experts may allow for modification of this risk prior to transplant. In some underweight patients, placement of an enteral feeding tube and initiation of enteral feedings may be considered.</p>
+
+    <p>Psychosocial assessment is also a key component of the evaluation of patients under consideration for lung transplantation, and a multidisciplinary approach with transplant social work, psychiatry, and financial care coordination is often helpful. The pretransplant evaluation should cover:</p>
+
+    <ul>
+      <li><b>Psychiatric disorders</b> such as anxiety and depression, which can be exacerbated in the setting of transplantation — assess and optimise them.</li>
+      <li><b>Substance abuse disorders</b>, and compliance with medical therapy recommendations.</li>
+      <li><b>Perioperative pain management</b> in the setting of medical therapy for opioid use disorder may need additional multidisciplinary input, but the need for this plan alone should not preclude transplantation.</li>
+      <li><b>A strong support system</b>, given the potential posttransplant care needs.</li>
+      <li><b>Insurance coverage</b> for all phases of transplant care, expected medication copayments, and financial resources for other expenses — confirmed during the transplant evaluation. Fundraising opportunities and subsidies for medications may need to be pursued in order to proceed safely with listing.</li>
+    </ul>
+
+    <div class="reveal" data-q="A 68-year-old with COPD and no other medical problems asks whether age rules out a transplant. What do you tell them?">
+      <p>Age in and of itself is typically not a contraindication at most centres, but more than 65 years is listed as a relative contraindication and older patients with significant comorbidities may be at prohibitive risk. What matters is the combination of comorbidity, functional status and frailty — a fit 68-year-old can be evaluated, while a frail one with several comorbidities may not be a candidate.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="candidate-management" data-toc="Candidate management">
+    <h2>LUNG TRANSPLANT CANDIDATE MANAGEMENT</h2>
+    <p>Lung transplant candidates benefit from meticulous medical care to ensure that they are in optimal condition at the time of transplant. Oxygen is prescribed to maintain adequate systemic oxygenation to allow for moderate physical activity and exertion. Patients should be enrolled in pulmonary rehabilitation programs, if available, and should continue to participate in daily physical exercises.</p>
+
+    <div class="cards">
+      <div class="card"><span class="tag">Pulmonary vascular disease</span><h4>Protect the right ventricle</h4><p>Patients with severe pulmonary hypertension awaiting transplant need special attention to right ventricular function. Pulmonary vasodilator therapy is recommended and should not be stopped prior to transplant; secondary pulmonary hypertension should be assessed for the utility of direct pulmonary vasodilator therapy. Periodic echocardiography is recommended, and clearly worsening ventricular function calls for right heart catheterisation and assessment of responsiveness to short-acting vasodilator therapy.</p></div>
+      <div class="card"><span class="tag">Restrictive disease</span><h4>Continue disease-modifying therapy</h4><p>Consider continuation of immune modulators and/or antifibrotic therapy. Available literature does not indicate that continuing antifibrotic therapy before transplant increases the risk of wound dehiscence or worsens posttransplant outcomes. Increased pulmonary vascular resistance can occur as disease progresses, and acute exacerbations are associated with a severe acute decrease in right ventricular function. Steroids are used for acute exacerbations, but chronic steroid use harms wound healing, so use should be limited and, if unavoidable, tapered rapidly.</p></div>
+      <div class="card"><span class="tag">Cystic fibrosis</span><h4>Control glucose before surgery</h4><p>Pancreatic dysfunction can make normal blood glucose difficult to maintain, and uncontrolled diabetes makes posttransplant glucose management very challenging. Optimise diabetes management before transplantation.</p></div>
+    </div>
+
+    <p>Despite optimal medical therapy, the underlying disease in wait-listed patients will almost always continue to worsen. Prioritisation of patients awaiting lung transplant is determined by the CAS system.</p>
+
+    <p>The LAS system was introduced in 2005 with the goal of minimising wait-list mortality and maximising posttransplant survival. This system focused on prioritising candidates most at risk for death while awaiting transplantation, and its key modelling variables focused on survival metrics. The CAS was introduced in 2023. While incorporating survival as a key component, the CAS also includes variables related to special biological considerations such as blood type and sensitisation with human leukocyte antigen (HLA) antibodies, which can impact time to transplantation, as well as variables related to ethical and practical considerations such as patient access to transplant and efficiency of the planned procedure. In addition, the CAS aims to create an allocation system that addresses prioritisation more continuously, rather than placing candidates within firm boundaries or groups that create hard cutoffs for transplant access.</p>
+
+    <div class="stats">
+      <div class="stat"><span class="n">10–12</span><span class="l">patient deaths per 100 patient-years on the wait list under the LAS</span></div>
+      <div class="stat"><span class="n">2005 → 2023</span><span class="l">LAS introduced → CAS introduced in the United States</span></div>
+    </div>
+
+    <p>While under the LAS patients continued to die at a rate of 10–12 patient deaths per 100 patient-years on the wait list, models of CAS allocation suggest expected improvements in both wait-list mortality and posttransplant survival, as well as improvements in equity in access to transplantation. Further studies of the actual results after implementation will be needed to confirm these expectations.</p>
+
+    <p>A major consequence of improved efficiency in matching the sickest patients to the available pool of donors has been an increased use of extracorporeal membrane oxygenation (ECMO) devices to bridge the most critically ill patients to transplant. Mechanical circulatory support with ECMO allows for patients to be potentially weaned from the ventilator, to maintain physical activity and ambulation, and to be in a state of greater robustness as they await transplant. The posttransplant survival rate of patients bridged to transplant with ECMO is equivalent to those transplanted without the need for ECMO in experienced, high-volume centres and better than patients who had previously been transplanted directly from mechanical ventilatory support. Furthermore, with improvements in membrane oxygenator technology, platform miniaturisation, and improvements in cannula design, outcomes continue to improve.</p>
+
+    <div class="reveal" data-q="Why does the book support continuing antifibrotic therapy right up to transplant, when antifibrotics impair wound healing in other settings?">
+      <p>Because the available literature does not indicate that continuing antifibrotic therapy in lung transplant candidates increases the risk of wound dehiscence or worsens outcomes after transplant. Meanwhile, stopping therapy leaves a progressing disease with rising pulmonary vascular resistance and exacerbations that can precipitously reduce right ventricular function. The concern about wound healing is instead applied to chronic steroids, which should be limited and tapered rapidly.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="donor-considerations" data-toc="Donor considerations">
+    <h2>DONOR CONSIDERATIONS</h2>
+    <p>The ideal lung donor has remained constant since the inception of lung transplantation in the 1980s (Table 309-2). A donor between 25 and 40 years of age, with a PaO<sub>2</sub>/Fio<sub>2</sub> ratio &gt;350, no smoking history, a clear chest x-ray, clean bronchoscopy, and minimal ischaemic time is considered the ideal donor; however, it is quite rare that a donor meets all of these criteria for transplantation. In fact, the vast majority of donor lungs used for transplant fall outside these ideal lung donor criteria as established more than three decades ago.</p>
+
+    <div class="table-block" id="table-309-2">
+      <p class="table-cap"><span class="t-label">Table 309-2</span><span class="t-title">Characteristics of the Ideal Lung Donor</span></p>
+      <table class="data">
+        <tbody>
+          <tr><th scope="row">Donor age</th><td>&lt;55 years</td></tr>
+          <tr><th scope="row">ABO compatibility</th><td>Identical</td></tr>
+          <tr><th scope="row">Chest radiograph</th><td>Clear</td></tr>
+          <tr><th scope="row">Pao<sub>2</sub>:Fio<sub>2</sub></th><td>&gt;300 on PEEP 5 cmH<sub>2</sub>O</td></tr>
+          <tr><th scope="row">Tobacco history</th><td>&lt;20 pack-years</td></tr>
+          <tr><th scope="row">Chest trauma</th><td>Absent</td></tr>
+          <tr><th scope="row">Evidence of aspiration</th><td>Absent</td></tr>
+          <tr><th scope="row">Prior thoracic surgery</th><td>None</td></tr>
+          <tr><th scope="row">Sputum Gram stain</th><td>Negative</td></tr>
+          <tr><th scope="row">Bronchoscopy findings</th><td>No purulent secretions</td></tr>
+        </tbody>
+      </table>
+      <p class="table-note">Notes: Abbreviation: PEEP, positive end-expiratory pressure.</p>
+    </div>
+
+    <p>Donors must have irreversible brain injury, and the majority of donors are brain dead. Only 20% of all donors with brain death are suitable lung donors due to the development of severe neurogenic pulmonary oedema and increased susceptibility of potential lung allografts to infection and injury.</p>
+
+    <p>Absolute contraindications to lung donation include radiographic evidence of chronic lung disease such as emphysema and pulmonary fibrosis. Other absolute contraindications include active malignancy, a donor history of severe asthma requiring multiple hospitalisations, and positive HIV status. Relative contraindications include older donor age, severe thoracic trauma with extensive pulmonary contusions, the presence of pulmonary hypertension, and prolonged donor hypotension or acute hypoxaemia.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Absolute — do not use</h4>
+        <ul>
+          <li>Radiographic chronic lung disease (emphysema, pulmonary fibrosis)</li>
+          <li>Active malignancy</li>
+          <li>Severe asthma with multiple hospitalisations</li>
+          <li>Positive HIV status</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Relative — weigh the risk</h4>
+        <ul>
+          <li>Older donor age</li>
+          <li>Severe thoracic trauma with extensive pulmonary contusions</li>
+          <li>Pulmonary hypertension</li>
+          <li>Prolonged donor hypotension or acute hypoxaemia</li>
+        </ul>
+      </div>
+    </div>
+
+    <p>The standard lung donor evaluation includes a donor medical and social history, physical examination, and laboratory examination. Chest imaging is mandatory, as are arterial blood gases, bronchoscopy, and serologic tests for cytomegalovirus (CMV), Epstein-Barr virus (EBV), hepatitis B and C, HIV, <i>Toxoplasma</i>, rapid plasma reagin, and herpes simplex virus.</p>
+
+    <p>The presence of consolidation and atelectasis, while not absolute contraindications to transplant, are often difficult to assess with noncontrast radiographic imaging alone. Ventilation parameters must be evaluated to ensure adequate compliance of the donor lungs, with peak airway pressures &lt;30 cmH<sub>2</sub>O being ideal. Direct on-site inspection of the lungs and assessment for nodules, compliance, and full expansion are the final necessary steps before acceptance of donor lungs for transplant.</p>
+
+    <p>More recently, there has been an expanded use of allografts from donors after cardiac death (DCD) due to the ability to rehabilitate donor lungs using ex vivo lung perfusion (EVLP). DCD donors are patients who present with irreversible brain injury but without overt brain death. The potential donor allografts are often exposed to a period of prolonged warm ischaemia during the donation process; there has been a concern about early graft dysfunction after DCD donation. Steen and colleagues in Lund demonstrated that EVLP could be used to assess these marginal donors prior to transplant. The landmark publication of the Normothermic Ex Vivo Lung Perfusion in Clinical Lung Transplantation trial in 2011 generated renewed interest in DCD lung donors. The group from the University of Toronto was also able to demonstrate that brain-dead donors with unacceptable donor lung parameters could be rehabilitated with the use of EVLP. They were able to salvage up to 50% of selected unsuitable donor lung allografts with the use of acellular normothermic hyperosmotic perfusion with excellent short-term outcomes.</p>
+
+    <h3>Donor Management</h3>
+    <p>Brain death causes severe perturbations in the potential donor lung allograft function. The development of severe pulmonary oedema often accompanies brain death. The haemodynamic instability and neurogenic shock that can accompany brain death are also major stressors on the preservation of donor allograft function. The primary goal of donor management is, therefore, the maintenance of haemodynamic stability and preservation of donor lung function.</p>
+
+    <p>Judicious fluid resuscitation and avoidance of excessive resuscitation should be employed. Volume replenishment should be limited to maintain the central venous pressure between 5 and 8 mmHg. In general, crystalloid fluid boluses are to be avoided. Diabetes insipidus is common in donors and requires the use of intravenous vasopressin to prevent excessive urine loss. In general, blood transfusions should be avoided; however, if necessary, CMV-negative and leukocyte-filtered blood should be used whenever possible. Hypothermia should be avoided as it predisposes to ventricular arrhythmias and metabolic acidosis.</p>
+
+    <p>Excessive oxygen delivery should be minimised to prevent free-radical injury to the potential lung allograft. Positive end-expiratory pressures on the ventilator should be maintained to avoid the development of atelectasis. More recently, airway pressure release modes of ventilation have been utilised to preserve lung function and minimise barotrauma from prolonged ventilation.</p>
+
+    <div class="widget" id="w-donor">
+      <div class="w-head"><span class="w-badge">Airway model</span><h4>Screen a donor lung</h4></div>
+      <div class="w-body"><!-- filled by assets/js/chapters/ch309-s1.js --></div>
+    </div>
+
+    <div class="reveal" data-q="A 60-year-old brain-dead donor has a PaO2:FiO2 of 280 on PEEP 5 cmH2O and a clear chest radiograph. Is the lung unusable because it misses the ideal criteria?">
+      <p>No. The ideal criterion is a ratio &gt;300, so this donor falls outside it — but the vast majority of donor lungs actually used for transplant fall outside these ideal criteria. What matters first is the absence of absolute contraindications and a full assessment; DCD donors and selected lungs that fail initial parameters can be assessed or rehabilitated with EVLP.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="procurement" data-toc="Procurement">
+    <h2>PROCUREMENT OPERATION</h2>
+    <p>Prior to incision, a thorough bronchoscopic evaluation is completed. The anatomy of the donor airways is defined. Any secretions that may be present are evacuated, and the airways are examined to rule out the presence of any lesions or masses. The epithelial lining is inspected for evidence of excessive friability and haemorrhage, which may indicate significant infection. A median sternotomy incision is employed to access the chest for lung procurement. The pleural spaces are opened and both lungs are inspected, palpated, and gently recruited to evaluate for suspicious nodules, consolidation, and/or pulmonary infarction.</p>
+
+    <ol class="steps">
+      <li><b>Heparinise and cannulate</b>The donor is systemically heparinised, and the main pulmonary artery is cannulated.</li>
+      <li><b>Give prostacyclin</b>Fifteen minutes before explant, prostacyclin is introduced into the main pulmonary artery and allowed to circulate through the lungs. This vasoreactive prostanoid helps to ensure adequate pulmonary flush by dilating the pulmonary vasculature.</li>
+      <li><b>Arrest the heart, then flush</b>The heart is arrested first, then the pulmonoplegia solution is instilled into the lungs at a low controlled pressure. Topical iced-saline solution is instilled into both pleural spaces.</li>
+      <li><b>Flush retrogradely</b>After the heart has been explanted, the individual pulmonic veins are flushed retrogradely.</li>
+      <li><b>Store and transport</b>The lungs are re-expanded, the trachea is clamped, and the explanted allograft is stored in ice-cold saline solution for transport.</li>
+    </ol>
+
+    <p>If the right and left lungs are being procured for different recipients, the posterior left atrium, the main pulmonary artery, and the left main-stem bronchus are divided to separate the right and left lungs, and the organs are stored and shipped separately. New preservation technologies and studies of optimal temperature for storage and transport may allow for longer transport times and time to implantation. Investigations of the impacts of these advances are ongoing.</p>
+
+    <div class="reveal" data-q="Why is prostacyclin given into the pulmonary artery 15 minutes before the lungs are explanted?">
+      <p>It is a vasoreactive prostanoid that dilates the pulmonary vasculature, which helps ensure an adequate pulmonary flush. Without good vasodilation, the cold pulmonoplegia solution may not distribute evenly through the donor lung.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="recipient-operation" data-toc="Operation and early care">
+    <h2>RECIPIENT OPERATION AND EARLY POSTTRANSPLANT CONSIDERATIONS</h2>
+
+    <h3>Recipient Operation</h3>
+    <p>The recipient operation can be divided into two parts. The first part involves the explant of the native lung, and the second part involves the implant of the new lung. There are generally three main surgical approaches to the completion of the operation: a right or left thoracotomy, a transverse thoracosternotomy (clamshell), or a median sternotomy. These approaches are all favoured by various centres for different benefits.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Thoracotomy</h4>
+        <ul>
+          <li>Allows explant and implant without cardiopulmonary bypass (CPB)</li>
+          <li>Often the preferred approach for single-lung transplant</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Clamshell</h4>
+        <ul>
+          <li>Increased exposure compared with thoracotomy or median sternotomy</li>
+          <li>Greater morbidity and postoperative wound complications</li>
+          <li>Can be used for bilateral transplant and may avoid CPB</li>
+        </ul>
+      </div>
+    </div>
+
+    <p>A median sternotomy approach can be used to perform bilateral lung transplant. This approach offers the advantage of fewer wound complications, less postoperative pain, and flexibility with more complex or concomitant cardiac procedures at the time of lung transplant. This approach mandates the use of CPB. The routine use of CPB allows for early pneumonectomies without haemodynamic compromise and can significantly reduce the ischaemic time to the second allograft. Additionally, overcirculation to the first allograft can be minimised with the routine use of CPB. Others prefer to avoid CPB as avoidance may be associated with decreased need for blood product administration and lower incidence of primary graft dysfunction.</p>
+
+    <p>Over the past 5 years, there has been a movement away from CPB for mechanical circulatory support toward ECMO. ECMO is an alternative strategy for providing haemodynamic and pulmonary support of the patient undergoing lung transplantation. The key difference between CPB and ECMO is the ability to salvage shed blood with CPB, the use of a blood reservoir with CPB, and the ability to filter air from the venous system before it is delivered to the arterial circuit with CPB. This flexibility is provided by exposing the blood in the system to a much larger foreign surface and has been associated with significantly increased inflammation and tendency for thrombosis. Therefore, ECMO requires much lower levels of anticoagulation than CPB.</p>
+
+    <div class="compare">
+      <div>
+        <h4>CPB</h4>
+        <ul>
+          <li>Salvages shed blood and uses a blood reservoir</li>
+          <li>Filters air from the venous system before the arterial circuit</li>
+          <li>Larger foreign surface — more inflammation and thrombosis</li>
+          <li>Higher anticoagulation requirement</li>
+        </ul>
+      </div>
+      <div>
+        <h4>ECMO</h4>
+        <ul>
+          <li>Lower anticoagulation requirement</li>
+          <li>Tendency toward less blood product administration</li>
+          <li>With CPB support periods &gt;180 min, a tendency to decreased rates of primary graft dysfunction</li>
+          <li>Careful attention to avoid air entrainment into the circuit is mandatory</li>
+        </ul>
+      </div>
+    </div>
+
+    <p>The advantages of ECMO-supported lung transplantation are a tendency toward less blood product administration and, in situations in which CPB support periods are longer (&gt;180 min), a tendency to decreased rates of primary graft dysfunction. Data suggest that the use of ECMO for mechanical support during lung transplant is safer than lung transplant with no mechanical support, and the recommendation is to use ECMO for all cases. Its use may especially be helpful for cases that are expected to require longer support times.</p>
+
+    <p>Anaesthetic monitoring for lung transplant should include arterial pressure monitoring, pulse oximetry, continuous electrocardiographic monitoring, temperature monitoring, and urine output monitoring. Large-bore IV access and central venous access are vital to manage the patient safely. On a selective basis, pulmonary artery pressure monitoring and transesophageal echocardiographic monitoring may be useful. For patients without the planned use of CPB, double-lumen endotracheal tubes are mandatory, whereas they can be avoided for patients transplanted on CPB.</p>
+
+    <p>Once access to the thorax has been completed, the hilar structures are isolated and divided. The bronchial anastomosis is completed first, and the anastomosis is checked to ensure that it is secure by insufflating the lung gently while keeping the anastomosis under saline solution to observe for bubbles. The donor left atrial cuff incorporating the pulmonary vein is connected to the native left atrium, and the donor right or left pulmonary artery is connected to the native pulmonary artery. After completion of the vascular anastomoses, the lungs are gently reperfused. During this early reperfusion period, lung-protective ventilation strategies are employed and oxygen tension is reduced. The patient is transitioned to normal ventilation, drains are placed in the thoracic cavity, and the wounds are closed.</p>
+
+    <h3>Induction of Immunosuppression</h3>
+    <p>Initiation of immunosuppression starts with induction of the patient under general anaesthesia. Many programs utilise an induction agent (most commonly an interleukin 2 [IL-2] receptor/CD25 antagonist, but antithymocyte globulin, anti-CD52 monoclonal antibodies, or other induction agents may also be used), and systemic corticosteroids and purine modulators are administered after induction is complete. If an IL-2 receptor antagonist is utilised for induction, a second dose is administered 4 days after the original dose. An additional dose of methylprednisolone is administered after allograft reperfusion in the operating room. Three-drug immune suppression is initiated with a calcineurin inhibitor, purine modulator, and continued systemic corticosteroids. In patients with severe acute renal dysfunction, calcineurin inhibitor initiation may be delayed.</p>
+
+    <aside class="callout pearl">
+      <p class="callout-title">Clinical pearl</p>
+      <p>Renal dysfunction appears twice in this chapter: it is a relative contraindication before transplant, and severe acute renal dysfunction after transplant may delay initiation of the calcineurin inhibitor. Both follow from the same nephrotoxicity.</p>
+    </aside>
+
+    <h3>Perioperative Considerations and Complications</h3>
+    <p>Early morbidity and mortality after lung transplant most commonly are sequelae of primary graft dysfunction or infection. Very rarely, hyperacute rejection has been observed; however, with the implementation of robust systems to ensure ABO and HLA compatibility at the time of transplant, the occurrence of hyperacute rejection is extremely uncommon.</p>
+
+    <p>Primary graft dysfunction (PGD) encompasses a constellation of findings that result in poor early graft function after transplant. This phenomenon is often the consequence of ischaemia-reperfusion injury in the allograft and is not related to infection or rejection. It is characterised by a diffuse pattern of infiltrates on the chest x-ray and poor pulmonary gas exchange with PaO<sub>2</sub>:Fio<sub>2</sub> ratios &lt;300, with severe PGD characterised by diffuse severe infiltrates and a PaO<sub>2</sub>:Fio<sub>2</sub> ratio of &lt;100 at 72 h posttransplant.</p>
+
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">“a PaO<sub>2</sub>:Fio<sub>2</sub> ratio of &lt;100 at 72 h posttransplant”</span> as the definition of severe PGD. The ISHLT 2016 consensus grades severe (grade 3) primary graft dysfunction as a PaO<sub>2</sub>:Fio<sub>2</sub> ratio &lt;200 with radiographic opacities (any ratio on ECLS), assessed at reperfusion and at 24, 48 and 72 h; grade 2 is 200–300. The cut-off should read &lt;200, not &lt;100.</p>
+      <a class="source" href="https://jtd.amegroups.org/article/view/76960/html">Luu HY et al. Management of primary graft dysfunction after lung transplantation with extracorporeal life support: an evidence-based review. J Thorac Dis 2023;15:4090–4100 (table adapted from the 2016 ISHLT consensus)</a>
+    </aside>
+
+    <p>Most cases of PGD are mild and self-limiting, resolving with supportive care. However, if the PGD is severe and worsening despite maximal medical therapy, diuresis, inotropic therapy, maximal ventilation support, and paralysis of the patient, mechanical circulatory support with ECMO can become necessary. The incidence of severe PGD has been steady over the past two decades at approximately 10–15% in most programs. Severe PGD at 72 h posttransplant portends an increased mortality risk and is a risk factor for chronic lung allograft dysfunction (CLAD).</p>
+
+    <p>Bacterial, viral, and fungal infections are leading causes of morbidity and mortality in lung transplantation. The lung is one of the few solid organs that is in continuous contact with the environment. Each breath has the potential to introduce new organisms, and the reduced lymphatic function and mucociliary clearance in the transplanted lung increase the risk of serious infection. The highest incidence of infection is early after lung transplant and coincides with the intensity of immune suppression.</p>
+
+    <p>Early infections, occurring within the first month after transplantation, are commonly bacterial (especially gram-negative bacilli) and manifest as pneumonia, mediastinitis, urinary tract infections, catheter sepsis, and skin infections. Patients can develop pathogenic infections with organisms associated with pretransplant colonisation, and perioperative antibiotic regimens are often deployed to address this. Viral infections, and CMV infections in particular, can lead to severe recipient disease and early loss of graft and life. The majority of transplant programs employ antiviral prophylaxis in the early transplant period to avoid such complications.</p>
+
+    <p>Invasive fungal infections peak in frequency between 10 days and 2 months after transplantation. Fungal prophylaxis regimens in the early posttransplant period vary widely. Treatment consists of inhaled amphotericin B in the setting of airway infection and/or azole therapy with more advanced or invasive disease. The institution of prophylaxis with oral trimethoprim-sulfamethoxazole (or atovaquone or inhalational pentamidine for sulfa-allergic patients) has effectively prevented <i>Pneumocystis</i> pneumonia. The risk of <i>Pneumocystis</i> infection is highest during the first year after transplant. However, as infections can also occur late after transplant, most centres recommend prophylactic therapy be continued for life.</p>
+
+    <div class="reveal" data-q="A recipient develops diffuse infiltrates and a PaO2:FiO2 of 180 on day 1, with a negative septic screen. Is this infection, rejection or something else?">
+      <p>Think first of primary graft dysfunction: it is ischaemia-reperfusion injury, not infection or rejection, and shows diffuse infiltrates with a ratio &lt;300. Most cases are mild and resolve with supportive care. Escalating antibiotics will not fix the graft; if it is severe and worsening despite maximal medical therapy, diuresis, inotropes, maximal ventilation and paralysis, the next step is mechanical circulatory support with ECMO.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="long-term-management" data-toc="Long-term management">
+    <h2>LONG-TERM MANAGEMENT OF LUNG TRANSPLANT RECIPIENTS</h2>
+    <p>While survival after lung transplantation continues to improve by era, the survival rates in this group are lower than in other solid-organ cohorts. Approximately 50% of lung transplant recipients will experience at least one episode of acute rejection in the first posttransplant year, and by 5 years posttransplant, approximately half will have developed chronic rejection. As a result, posttransplant immune suppression regimens may be more aggressive than in other solid-organ recipients, as described above. The immunosuppressive regimen must be balanced against the potential toxicities that accrue with these medications over time.</p>
+
+    <h4>Acute cellular and antibody-mediated rejection</h4>
+    <p>Acute cellular rejection in lung transplant recipients is most common in the first posttransplant year, with a decreased but not absent frequency thereafter. Infections can stimulate cellular rejection, most clearly demonstrated in the setting of CMV infection, but also noted after other infections. Most programs incorporate a schedule of routine surveillance bronchoscopy to assess for acute cellular rejection posttransplant. Donor-derived cell-free DNA, which is produced in the setting of cell turnover and parenchymal injury, is increasingly being explored as a noninvasive method of detection of allograft dysfunction, most importantly in the setting of acute and chronic rejection.</p>
+
+    <p>Acute cellular rejection manifests as a lymphocytic infiltrate involving the distal small vessels and capillaries and/or a lymphocytic bronchiolitis involving the distal airways of the lung. Acute cellular rejection, a risk factor for the development of CLAD, is treated with augmented immune suppression. Antibody-mediated rejection in its classic form is a neutrophilic vasculitis associated with the small vessels and capillaries of the lung, with associated deposition of by-products of the complement cascade, in the setting of allograft dysfunction and circulating donor-specific HLA antibodies in the blood. The manifestations of antibody-mediated rejection in the lung allograft are less specific than in other organs. Further research is ongoing into the diagnostic and treatment considerations of this entity in lung transplantation.</p>
+
+    <h4>Chronic lung allograft dysfunction</h4>
+    <p>CLAD is an overarching description of the syndrome of long-term allograft rejection. The classic manifestation of CLAD is obliterative bronchiolitis, the development of fibrinous material within the distal airways that leads to small-airways obstruction. As transbronchial biopsies are insensitive for diagnosing obliterative bronchiolitis, a clinical diagnostic designation of bronchiolitis obliterans syndrome can be made when specific PFT criteria are met and other causes of PFT decline are excluded.</p>
+
+    <p>CLAD can also present as a restrictive phenotype, with imaging demonstrating upper lobe–predominant pleural thickening, small lung volumes, and interstitial changes on high-resolution computed tomography (CT). Numerous therapies for CLAD have been utilised, including azithromycin, montelukast, extracorporeal photopheresis, alemtuzumab, and others, with varying degrees of success.</p>
+
+    <h4>Infection over the lifetime</h4>
+    <p>Infection is a significant complication of lung transplantation, with persistent risk over the lifetime of the transplant recipient. As time progresses, the chance of opportunistic infection increases. The risk of bacterial infection and fungal infection remains, and can affect the lung parenchyma, airways and anastomotic sites, and other organs. Viral infections, such as CMV reactivation and infection, EBV-associated posttransplant lymphoproliferative disease, and other rarer infections, can also develop in the later posttransplant setting as well.</p>
+
+    <h4>Long-term medical complications</h4>
+    <p>Numerous longer-term medical complications can be seen in lung transplant recipients. Essential hypertension, diabetes mellitus, chronic renal insufficiency, and bone loss are some examples of chronic medical conditions observed following transplantation. A multidisciplinary approach to care that involves the patient’s primary care physician, local pulmonologist, and appropriate subspecialists, along with transplant pharmacy, as well as social work and care coordination, is beneficial in addressing the complex needs of lung transplant recipients over time. Predictors of short- and long-term outcomes after lung transplantation are outlined in Table 309-3.</p>
+
+    <div class="table-block" id="table-309-3">
+      <p class="table-cap"><span class="t-label">Table 309-3</span><span class="t-title">Predictors of Survival After Lung Transplantation</span></p>
+      <table class="data wide-cols">
+        <thead>
+          <tr>
+            <th scope="col" aria-label="Factor group"></th>
+            <th scope="col">1-YEAR SURVIVAL</th>
+            <th scope="col">≥10-YEAR SURVIVAL</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Donor factors</td>
+            <td>HCV donor</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td rowspan="7">Recipient factors</td>
+            <td>Age &lt;70 years</td>
+            <td>Age 18–35 years</td>
+          </tr>
+          <tr>
+            <td>Diagnosis other than pulmonary fibrosis, pulmonary hypertension, sarcoidosis, A1AT</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>O<sub>2</sub> requirement &lt;5 L</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>CI &gt;2</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>Outpatient at time of transplant</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>Preserved recipient eGFR</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>Total bilirubin &lt;2</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td rowspan="2">Donor/recipient factors</td>
+            <td>Non–female-to-male transplant</td>
+            <td>Higher levels of HLA matching</td>
+          </tr>
+          <tr>
+            <td>Donor/recipient weight ratio &gt;0.7</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td rowspan="2">Operative factors</td>
+            <td>Avoidance of unplanned conversion to cardiopulmonary bypass</td>
+            <td>Bilateral lung transplant</td>
+          </tr>
+          <tr>
+            <td>Decreased ischemic time</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td rowspan="2">Posttransplant factors</td>
+            <td>PaO<sub>2</sub>/FIO<sub>2</sub> &gt;260 at 72 h</td>
+            <td>Fewer hospitalizations for rejection</td>
+          </tr>
+          <tr>
+            <td>Absent need for postoperative ECMO support</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>Other factors</td>
+            <td>Higher center volume</td>
+            <td>Higher center volume</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="table-note">Notes: Abbreviations: A1AT, α1 antitrypsin deficiency; ECMO, extracorporeal membrane oxygenation; eGFR, estimated glomerular filtration rate; Fio<sub>2</sub>, fraction of inspired oxygen; HCV, hepatitis C virus; HLA, human leukocyte antigen; Pao<sub>2</sub>, partial pressure of oxygen. ■</p>
+    </div>
+
+    <div class="reveal" data-q="A recipient 8 months after bilateral transplant has an FEV1 that has fallen 22% from baseline, with no infection and a CT showing small lung volumes. What syndrome is this, and what is the classic histology?">
+      <p>This is chronic lung allograft dysfunction. The classic manifestation is obliterative bronchiolitis — fibrinous material in the distal airways causing small-airways obstruction — and because transbronchial biopsies are insensitive, the clinical designation bronchiolitis obliterans syndrome is made when PFT criteria are met and other causes of decline are excluded. The restrictive phenotype, with upper lobe–predominant pleural thickening, small lung volumes and interstitial changes, is the other pattern.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="further-reading" data-toc="Further reading">
+    <h2>FURTHER READING</h2>
+    <details class="more">
+      <summary>Further reading <span class="hint">the book’s five references</span></summary>
+      <div class="body">
+        <ul>
+          <li>Cypel M et al: Normothermic ex vivo lung perfusion in clinical lung transplantation. N Engl J Med 364:1431, 2011.</li>
+          <li>Leard LE et al: Consensus document for the selection of lung transplant candidates: An update from the International Society for Heart and Lung Transplantation. J Heart Lung Transplant 40:1349, 2021.</li>
+          <li>Lehr CJ et al: The impact of change in definition of increased-risk donors on survival after lung transplant. J Thorac Cardiovas Surg 160:572, 2020.</li>
+          <li>OPTN Lung Transplantation Committee: Establish continuous distribution of lungs. <a href="https://optn.transplant.hrsa.gov/media/esjb4ztn/20211206-bp-lung-establish-cont-dist-lungs.pdf">https://optn.transplant.hrsa.gov/media/esjb4ztn/20211206-bp-lung-establish-cont-dist-lungs.pdf</a>. Accessed January 11, 2023.</li>
+          <li>Schwartz S et al: Procedural mechanical support for lung transplantation. Curr Opin Organ Transplant 26:309, 2021.</li>
+        </ul>
+      </div>
+    </details>
+  </section>
+
+  <section class="review" id="review">
+    <div class="review-head"><h2>Review this page</h2></div>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Lung transplantation">
+      [
+        {"q": "When was the Lung Allocation Score introduced, and what was its purpose?", "a": "In 2005, to prioritise organ allocation and to minimise wait-list mortality while maximising posttransplant survival."},
+        {"q": "Name the four UNOS diagnostic categories for lung allocation.", "a": "A — obstructive lung disease (including non–cystic fibrosis-related bronchiectasis and obliterative bronchiolitis); B — pulmonary vascular disease; C — cystic fibrosis; D — restrictive lung disease."},
+        {"q": "Which indication became more frequent after the LAS was introduced?", "a": "Idiopathic pulmonary fibrosis, the most common restrictive lung disease."},
+        {"q": "What replaced the LAS in the United States in 2023?", "a": "The lung Composite Allocation Score (CAS), which incorporates factors beyond survival, including access, efficiency and biological factors such as blood type and HLA sensitisation."},
+        {"q": "What was the average life expectancy from diagnosis of IPF before antifibrotic therapy?", "a": "3–5 years — the reason IPF became the cohort with the clearest survival benefit from transplantation."},
+        {"q": "Which BODE index values prompt referral and listing?", "a": "5 is an appropriate indication for referral for evaluation; 7 for listing for transplantation."},
+        {"q": "What FEV1 marks an additional indication for transplant consideration in obstructive disease?", "a": "FEV1 <25% predicted, along with the frequency and severity of exacerbations."},
+        {"q": "Which hemodynamic and functional findings suggest transplant evaluation in pulmonary vascular disease?", "a": "New York Heart Association class III or IV limitation and a cardiac index <2 L/min per m². Pulmonary veno-occlusive disease should be referred early."},
+        {"q": "When are patients with cystic fibrosis considered for evaluation?", "a": "Historically when FEV1 reaches ~30% predicted, but acceleration of exacerbations, recurrent haemoptysis, worsening function or nutrition, or resistant colonisation justify assessment irrespective of PFT results."},
+        {"q": "Which restrictive lung disease markers support transplant consideration?", "a": "FVC <80% predicted, DLCO <40% predicted, failure to respond to medical therapy, decline in PFTs on therapy, and functional decline."},
+        {"q": "Why is renal dysfunction a particular concern in lung transplant candidates?", "a": "Calcineurin inhibitors, the mainstay of posttransplant immunosuppression, are nephrotoxic; untreatable organ dysfunction is absolute and chronic kidney disease is relative."},
+        {"q": "How does 6-minute walk distance relate to transplant outcomes?", "a": "It is inversely correlated with both wait-list and posttransplant mortality, so most programs assess functional status as a candidacy criterion."},
+        {"q": "Which frailty instrument predicts lung transplant outcomes best?", "a": "The Lung Transplant Frailty Scale (LT-FS), which incorporates body composition and serum biomarkers."},
+        {"q": "Which Burkholderia species carries the highest posttransplant risk?", "a": "B. cenocepacia (formerly Genomovar III) — associated with bacteraemia, abscess formation and early mortality; programs that transplant such patients do so under a research structure after a specific risk discussion."},
+        {"q": "What is the U-shaped nutritional risk in lung transplantation?", "a": "Increased mortality at both low and high BMI: underweight (BMI <18) and obesity (specifically BMI >35)."},
+        {"q": "What are the absolute contraindications to lung donation?", "a": "Radiographic chronic lung disease such as emphysema or pulmonary fibrosis, active malignancy, severe asthma requiring multiple hospitalisations, and positive HIV status."},
+        {"q": "What proportion of brain-dead donors are suitable lung donors, and why so few?", "a": "Only 20%, because of severe neurogenic pulmonary oedema and increased susceptibility of the allograft to infection and injury."},
+        {"q": "What is EVLP used for?", "a": "Ex vivo lung perfusion assesses and rehabilitates marginal donor lungs, including DCD lungs and unacceptable brain-dead donor lungs; the Toronto group salvaged up to 50% of selected unsuitable allografts."},
+        {"q": "What is the target central venous pressure in donor management?", "a": "5–8 mmHg, with judicious fluid resuscitation, crystalloid boluses avoided, vasopressin for diabetes insipidus, and hypothermia avoided."},
+        {"q": "What is the key difference between CPB and ECMO as mechanical support during transplant?", "a": "CPB can salvage shed blood, uses a reservoir and filters air from the venous system, at the cost of a larger foreign surface, more inflammation and thrombosis; ECMO therefore needs much lower anticoagulation."},
+        {"q": "What is primary graft dysfunction, and what predicts a worse outcome?", "a": "Ischaemia-reperfusion injury causing diffuse infiltrates and PaO2:FiO2 <300 early after transplant. Severe PGD at 72 h predicts increased mortality and is a risk factor for CLAD; its incidence is about 10–15%."},
+        {"q": "What is the classic manifestation of chronic lung allograft dysfunction?", "a": "Obliterative bronchiolitis — fibrinous material within the distal airways causing small-airways obstruction — diagnosed clinically as bronchiolitis obliterans syndrome when PFT criteria are met and other causes excluded."}
+      ]
+      </script>
+      <script type="application/json" class="quiz" data-title="Self-test · Lung transplantation">
+      [
+        {"q": "A 58-year-old is newly diagnosed with IPF; FVC is 72% predicted and DLCO 38% predicted, with no other comorbidity. What is the best next step?", "options": ["Start an antifibrotic and review in 12 months", "Refer now for transplant evaluation", "List only if FEV1 falls below 25% predicted", "Wait until home oxygen is required"], "answer": 1, "explain": "The book says referral for IPF should still be considered at the time of diagnosis, and FVC <80% or DLCO <40% are additional indications. Antifibrotics slow but do not reverse disease, so waiting for decline loses time. The FEV1 <25% threshold belongs to obstructive disease, not IPF."},
+        {"q": "A patient with COPD has a BODE index of 6. What does the book recommend?", "options": ["They are too well for referral", "List immediately for transplant", "Refer for evaluation; the listing threshold is 7", "BODE is not used in COPD"], "answer": 2, "explain": "A BODE index of 5 is an appropriate indication for referral for evaluation and 7 for listing, so 6 means refer now. Listing immediately would jump the stated threshold, and BODE is explicitly the marker used in COPD."},
+        {"q": "A patient with cystic fibrosis is colonised with Burkholderia cenocepacia. Which statement is correct?", "options": ["Outcomes are comparable with non-colonised patients", "It is an absolute contraindication at every program", "It carries the highest posttransplant risk, and programs that transplant such patients do so under a research structure", "It matters only if the patient is febrile at listing"], "answer": 2, "explain": "B. cenocepacia (formerly Genomovar III) portends the highest risk, with bacteraemia, abscess and early mortality. Guidelines allow transplantation only under a research structure after a specific risk discussion. Outcomes comparable with non-colonised patients apply to other Burkholderia species, not cenocepacia."},
+        {"q": "A 45-year-old brain-dead donor has a PaO2:FiO2 of 260 on PEEP 5 cmH2O, a clear chest radiograph and a 10 pack-year history. Which is true?", "options": ["The lung meets all ideal donor criteria", "This is an absolute contraindication to donation", "The lung is unusable unless EVLP is available", "The ratio is below the ideal >300, but most donor lungs used in practice fall outside the ideal criteria"], "answer": 3, "explain": "Table 309-2 sets the ideal PaO2:FiO2 at >300, so this donor misses it. The book stresses that the vast majority of lungs actually used fall outside the ideal criteria; absence of absolute contraindications and full assessment matter more. EVLP is an option for selected marginal lungs, not a requirement here."},
+        {"q": "Which donor-management strategy follows the book?", "options": ["Generous crystalloid boluses to protect perfusion", "Limit fluids to keep central venous pressure at 5–8 mmHg", "Keep the donor hypothermic to protect the lungs", "Give routine blood transfusions"], "answer": 1, "explain": "Volume is limited to a CVP of 5–8 mmHg, and crystalloid boluses are generally avoided. Hypothermia is avoided because it predisposes to ventricular arrhythmias and metabolic acidosis, and transfusions are avoided unless necessary, when CMV-negative leukocyte-filtered blood is preferred."},
+        {"q": "What is the purpose of giving prostacyclin into the main pulmonary artery 15 minutes before explant?", "options": ["To arrest the heart", "To prevent rejection", "To sterilise the airways", "To dilate the pulmonary vasculature and ensure an adequate flush"], "answer": 3, "explain": "Prostacyclin is a vasoreactive prostanoid that dilates the pulmonary vasculature so the pulmonoplegia solution distributes well. The heart is arrested separately, and neither sterilisation nor immunosuppression is its purpose."},
+        {"q": "A bilateral lung transplant is performed through a median sternotomy. Which statement is correct?", "options": ["It avoids cardiopulmonary bypass", "It mandates CPB and offers fewer wound complications and less postoperative pain", "It is the preferred approach for single-lung transplant", "It has the highest rate of wound complications"], "answer": 1, "explain": "Median sternotomy mandates CPB but gives fewer wound complications, less pain and flexibility for concomitant cardiac procedures. Thoracotomy is the usual single-lung approach, and the clamshell carries the greater wound morbidity."},
+        {"q": "Which advantage does CPB have over ECMO during lung transplant?", "options": ["It requires less anticoagulation", "It can salvage shed blood, use a reservoir and filter air from the venous system", "It exposes blood to a smaller foreign surface", "It causes less inflammation"], "answer": 1, "explain": "Those salvage, reservoir and air-filtering capabilities come from exposing blood to a much larger foreign surface, which increases inflammation and thrombosis. ECMO therefore needs much lower anticoagulation, and ECMO tends to lower rates of primary graft dysfunction when CPB support periods are longer (&gt;180 min)."},
+        {"q": "A recipient has diffuse infiltrates and a PaO2:FiO2 of 180 at 72 hours, with negative cultures. What is the most likely process?", "options": ["Primary graft dysfunction from ischaemia-reperfusion injury", "Acute cellular rejection", "Bacterial pneumonia", "Hyperacute rejection"], "answer": 0, "explain": "PGD is ischaemia-reperfusion injury, not infection or rejection, and produces diffuse infiltrates with a ratio <300. Hyperacute rejection is extremely uncommon with robust ABO and HLA compatibility systems, and negative cultures argue against pneumonia."},
+        {"q": "Which infections dominate in the first month after lung transplant?", "options": ["CMV and other viruses", "Invasive fungal infections", "Gram-negative bacterial pneumonia, mediastinitis, urinary tract infection, catheter sepsis and skin infection", "Pneumocystis pneumonia"], "answer": 2, "explain": "Early infections within the first month are commonly bacterial, especially gram-negative bacilli. Viral prophylaxis targets CMV, fungal infections peak between 10 days and 2 months, and Pneumocystis prophylaxis is the reason that infection is now uncommon."},
+        {"q": "Which histological description fits acute cellular rejection?", "options": ["Neutrophilic vasculitis with complement deposition", "Fibrinous material within the distal airways", "A lymphocytic infiltrate of the distal small vessels and capillaries with or without lymphocytic bronchiolitis", "Upper lobe–predominant pleural thickening"], "answer": 2, "explain": "Acute cellular rejection is a lymphocytic infiltrate of the distal small vessels and capillaries and/or a lymphocytic bronchiolitis. Neutrophilic vasculitis with complement deposition describes antibody-mediated rejection, fibrinous distal-airway material describes obliterative bronchiolitis, and upper-lobe pleural thickening describes the restrictive CLAD phenotype."},
+        {"q": "Which statement about long-term infection prophylaxis is correct?", "options": ["Pneumocystis prophylaxis can stop after the first year", "Trimethoprim-sulfamethoxazole has effectively prevented Pneumocystis pneumonia, and most centres continue prophylaxis for life", "Inhaled amphotericin B is used to prevent CMV", "Antiviral prophylaxis is not used after lung transplant"], "answer": 1, "explain": "The risk of Pneumocystis is highest in the first year, but infection can occur late, so most centres continue prophylaxis for life. Alternatives for sulfa allergy are atovaquone or inhalational pentamidine. Inhaled amphotericin B treats airway fungal infection, and antiviral prophylaxis against CMV is standard early after transplant."}
+      ]
+      </script>
+    </div>
+  </section>
+
+</main>
+</div>
+</body>
+</html>

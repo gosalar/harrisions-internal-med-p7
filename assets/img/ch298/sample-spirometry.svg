@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="sp-title sp-desc">
+  <title id="sp-title">Expiratory flow-volume curves in health and in asthma</title>
+  <desc id="sp-desc">A normal curve reaches a high peak flow and declines in a straight line; an asthmatic curve has a lower peak and a concave, scooped expiratory limb.</desc>
+  <rect width="900" height="560" fill="#f7fbf9"/>
+  <g stroke="#dbe9e3" stroke-width="1">
+    <path d="M90 80H850M90 160H850M90 240H850M90 320H850M90 400H850"/>
+    <path d="M90 60V480M218 60V480M346 60V480M474 60V480M602 60V480M730 60V480M850 60V480"/>
+  </g>
+  <g font-family="Segoe UI, system-ui, sans-serif" font-size="16" fill="#4f6660">
+    <text x="470" y="530" text-anchor="middle">Volume expired (L)</text>
+    <text x="30" y="270" text-anchor="middle" transform="rotate(-90 30 270)">Flow (L/s)</text>
+    <text x="90" y="505" text-anchor="middle">0</text>
+    <text x="346" y="505" text-anchor="middle">2</text>
+    <text x="602" y="505" text-anchor="middle">4</text>
+    <text x="850" y="505" text-anchor="middle">6</text>
+    <text x="78" y="485" text-anchor="end">0</text>
+    <text x="78" y="325" text-anchor="end">2</text>
+    <text x="78" y="165" text-anchor="end">4</text>
+  </g>
+  <path d="M90 480H850" stroke="#4f6660" stroke-width="2.5" fill="none"/>
+  <path d="M90 60V480" stroke="#4f6660" stroke-width="2.5" fill="none"/>
+
+  <!-- normal -->
+  <path d="M95 480 C118 380 138 220 164 128 C178 96 202 96 218 130 C282 246 362 340 452 404 C548 462 650 478 752 478"
+        fill="none" stroke="#0c6b5c" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- asthma: lower peak, scooped expiratory limb -->
+  <path d="M95 480 C112 416 126 330 148 268 C162 238 184 236 198 262 C232 332 278 390 334 424 C398 458 462 472 540 478"
+        fill="none" stroke="#b0432f" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="1 0"/>
+
+  <g font-family="Segoe UI, system-ui, sans-serif" font-size="17" font-weight="600">
+    <rect x="640" y="96" width="196" height="76" rx="10" fill="#ffffff" stroke="#d2e0da"/>
+    <path d="M656 118h34" stroke="#0c6b5c" stroke-width="4.5" stroke-linecap="round"/>
+    <text x="700" y="124" fill="#122420">Normal</text>
+    <path d="M656 150h34" stroke="#b0432f" stroke-width="4.5" stroke-linecap="round"/>
+    <text x="700" y="156" fill="#122420">Asthma</text>
+  </g>
+  <g font-family="Segoe UI, system-ui, sans-serif" font-size="15" fill="#4f6660">
+    <text x="196" y="82">Peak expiratory flow</text>
+    <path d="M196 88 L196 116" stroke="#4f6660" stroke-width="1.5"/>
+  </g>
+</svg>
