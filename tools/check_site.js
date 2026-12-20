@@ -134,6 +134,8 @@ for (const file of listHtml()) {
     if (quiz < MIN.quiz) report(file, `only ${quiz} quiz questions (minimum ${MIN.quiz})`);
     if (!/class="objectives\b/.test(visible)) report(file, 'no objectives list (.objectives)');
     if (!/class="tldr\b/.test(visible)) report(file, 'no big-ideas box (.tldr)');
+    const left = [...new Set([...html.matchAll(/\{\{([A-Z_]+)[^}]*\}\}/g)].map((m) => m[1]))];
+    if (left.length) report(file, `template placeholders left: ${left.join(', ')}`);
     // page words: the hero and the book's content, not the review section
     const body = visible.split(/<section\b[^>]*class="review\b/)[0].replace(/<[^>]+>/g, ' ');
     const words = (body.match(/[A-Za-z0-9À-ɏ]+(?:['’-][A-Za-z0-9]+)*/g) || []).length;
